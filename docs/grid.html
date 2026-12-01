@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -22,11 +22,18 @@
     <link rel="icon" href="images/favicon/favicon-32x32.png" sizes="32x32" />
     <!--  Android 5 Chrome Color-->
     <!--<meta name="theme-color" content="#EE6E73" />-->
-    <style>
-      @import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i");
-    </style>
+    <style>@import "https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i";</style>
     
     <!-- CSS-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.colors.min.css"
+    />
+    
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
@@ -39,140 +46,10 @@
       const theme = localStorage.getItem("theme");
       if (theme) document.documentElement.setAttribute("theme", theme);
     </script>
-    <style>
-      .promo {
-        width: 100%;
-      }
-
-      .promo i {
-        margin: 30px 0;
-        color: var(--secondary-color);
-        font-size: 5rem;
-        display: block;
-      }
-
-      .promo-caption {
-        font-size: 1.25rem;
-        font-weight: 500;
-        margin-top: 5px;
-        margin-bottom: 0;
-      }
-
-      .grid-example {
-        border: 1px solid #888;
-        text-align: center;
-        font-size: 26px;
-        background-color: lightcoral;
-        color: white;
-      }
-      .grid-example span {
-        line-height: 50px;
-      }
-
-      .promo-example {
-        overflow: hidden;
-      }
-
-      #site-layout-example-left {
-        height: 300px;
-      }
-      #site-layout-example-right {
-        background-color: #0008; /*
-        color-mix(in srgb, var(--md-sys-color-primary) 60%, transparent);
-        */
-        height: 300px;
-      }
-      #site-layout-example-top {
-        background-color: var(--md-sys-color-primary);
-        height: 42px;
-      }
-
-      .flat-text-header {
-        height: 35px;
-        width: 80%;
-        display: block;
-        margin: 27px auto;
-      }
-
-      .flat-text {
-        height: 25px;
-        width: 80%;
-        background-color: var(--md-sys-color-on-secondary-container);
-        display: block;
-        margin: 27px auto;
-      }
-      .flat-text.small {
-        width: 25%;
-        height: 25px;
-        background-color: rgba(0, 0, 0, 0.15);
-      }
-      .flat-text.full-width {
-        width: 100%;
-      }
-
-      /* Chrome Browser */
-      /*
-      $bottomColor: #e2e2e1;
-      $topColor: lighten($bottomColor, 2%);
-      */
-      .browser-window {
-        text-align: left;
-        width: 100%;
-        height: auto;
-        display: inline-block;
-        border-radius: 5px 5px 2px 2px;
-        background-color: var(--background-color-level-4dp);
-        margin: 20px 0px;
-        overflow: hidden;
-      }
-      .browser-window .top-bar {
-        height: 30px;
-        border-radius: 5px 5px 0 0;
-        /*
-        border-top: thin solid lighten($topColor, 1%);
-        border-bottom: thin solid darken($bottomColor, 1%);
-        background: linear-gradient($topColor, $bottomColor);
-        */
-      }
-
-      .browser-window .circle {
-        height: 10px;
-        width: 10px;
-        display: inline-block;
-        border-radius: 50%;
-        /*
-        background-color: lighten($topColor, 10%);
-        */
-        margin-right: 1px;
-      }
-
-      #close-circle {
-        background-color: #ff5c5a;
-      }
-      #minimize-circle {
-        background-color: #ffbb50;
-      }
-      #maximize-circle {
-        background-color: #1bc656;
-      }
-
-      .browser-window .circles {
-        margin: 5px 12px;
-      }
-      .browser-window .content {
-        margin: 0;
-        width: 100%;
-        /* min-height: 100%;*/
-        display: inline-block;
-        border-radius: 0 0 5px 5px;
-        background-color: #fafafa;
-      }
-      .browser-window .row {
-        margin: 0;
-      }
-    </style>
-    <script type="module" crossorigin src="/assets/main-a1677ca0.js"></script>
-    <link rel="stylesheet" href="/assets/main-606ec849.css">
+    <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/js/materialize.min.js"></script>
+    <style>.promo{width:100%}.promo i{color:var(--secondary-color);margin:30px 0;font-size:5rem;display:block}.promo-caption{margin-top:5px;margin-bottom:0;font-size:1.25rem;font-weight:500}.grid-example{text-align:center;color:#fff;background-color:#f08080;border:1px solid #888;font-size:26px}.grid-example span{line-height:50px}.promo-example{overflow:hidden}#site-layout-example-left{height:300px}#site-layout-example-right{background-color:#0008;height:300px}#site-layout-example-top{background-color:var(--md-sys-color-primary);height:42px}.flat-text-header{width:80%;height:35px;margin:27px auto;display:block}.flat-text{background-color:var(--md-sys-color-on-secondary-container);width:80%;height:25px;margin:27px auto;display:block}.flat-text.small{background-color:#00000026;width:25%;height:25px}.flat-text.full-width{width:100%}.browser-window{text-align:left;background-color:var(--background-color-level-4dp);border-radius:5px 5px 2px 2px;width:100%;height:auto;margin:20px 0;display:inline-block;overflow:hidden}.browser-window .top-bar{border-radius:5px 5px 0 0;height:30px}.browser-window .circle{border-radius:50%;width:10px;height:10px;margin-right:1px;display:inline-block}#close-circle{background-color:#ff5c5a}#minimize-circle{background-color:#ffbb50}#maximize-circle{background-color:#1bc656}.browser-window .circles{margin:5px 12px}.browser-window .content{background-color:#fafafa;border-radius:0 0 5px 5px;width:100%;margin:0;display:inline-block}.browser-window .row{margin:0}</style>
+    <script type="module" crossorigin src="/assets/main-Dk89YWCf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-TRM-5TAk.css">
   </head>
   <body>
     <header>
@@ -183,10 +60,19 @@
         <nav class="nav navbar">
           <div class="nav-wrapper primary">
             <a class="brand-logo">Grid</a>
-            <a class="sidenav-trigger" href="#" data-target="nav-mobile"><i class="material-icons">menu</i></a>
-            <ul class="right">
+            <a class="sidenav-trigger" href="#" data-target="nav-mobile"
+              ><i class="material-icons">menu</i></a
+            >
+    
+            <ul style="margin-left: 300px" class="right">
               <li>
-                <a href="" onclick="paletteSelectorModal.showModal(); return false;">
+                <a
+                  href=""
+                  onclick="
+                    paletteSelectorModal.showModal();
+                    return false;
+                  "
+                >
                   <i class="material-icons">palette</i>
                 </a>
               </li>
@@ -196,12 +82,28 @@
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://github.com/materializecss/materialize" target="_blank" rel="noopener" title="Check out our GitHub">
-                  <img src="images/github.svg" alt="GitHub logo" style="height: 20px" />
+                <a
+                  class="ext-link"
+                  href="https://github.com/materializecss/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Check out our GitHub"
+                >
+                  <img
+                    src="images/github.svg"
+                    alt="GitHub logo"
+                    style="height: 20px"
+                  />
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://opencollective.com/materialize" target="_blank" rel="noopener" title="Support us via OpenCollective">
+                <a
+                  class="ext-link"
+                  href="https://opencollective.com/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Support us via OpenCollective"
+                >
                   <img src="images/opencollective.svg" alt="Open Collective logo" />
                 </a>
               </li>
@@ -214,14 +116,25 @@
       <ul class="sidenav sidenav-fixed" id="nav-mobile">
         <li class="logo">
           <a class="brand-logo" id="logo-container" href="/">
-            <img id="front-page-logo" src="images/materialize.svg" alt="Materialize Web Logo" />
+            <img
+              id="front-page-logo"
+              src="images/materialize.svg"
+              alt="Materialize Web Logo"
+            />
             Materialize
           </a>
         </li>
     
         <li class="search">
           <div class="search-wrapper">
-            <input class="search-docs" id="search" type="search" placeholder="Search" autocomplete="off" autofocus /><i class="material-icons">search</i>
+            <input
+              class="search-docs"
+              id="search"
+              type="search"
+              placeholder="Search"
+              autocomplete="off"
+              autofocus
+            /><i class="material-icons">search</i>
           </div>
         </li>
     
@@ -262,10 +175,6 @@
         <a href="pulse.html">
         
         Pulse</a>
-      </li><li class="">
-        <a href="sass.html">
-        
-        Sass</a>
       </li><li class="">
         <a href="shadow.html">
         
@@ -467,50 +376,75 @@
         <a href="mobile.html">
         <span class="material-icons">mobile_friendly</span>
         Mobile</a>
-      </li> 
-    
-        <li class="version">
-          <a class="dropdown-trigger" href="#" data-target="version-dropdown">
-            <!-- svg -->
-            v2.2.2 (Latest)
-            <svg class="caret" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7 10l5 5 5-5z"></path>
-              <path d="M0 0h24v24H0z" fill="none"></path>
-            </svg>
-          </a>
-          <ul class="dropdown-content" id="version-dropdown">
-            <li><a href="/version/v2.2.2/">v2.2.2 (Latest)</a></li>
-            <li><a href="/version/v2.2.1/">v2.2.1</a></li>
-            <li><a href="/version/v2.1.1/">v2.1.1</a></li>
-            <li><a>2.1.0</a></li>
-            <li><a>2.0.4</a></li>
-            <li><a>2.0.3-alpha</a></li>
+      </li>  <li>
+          <ul class="collapsible collapsible-accordion">
+            <li class="">
+              <a class="collapsible-header waves-effect">
+              
+              Versions
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li class="">
+        <a href="/version/v2.3.X/">
+        
+        2.3.X</a>
+      </li><li class="">
+        <a href="/version/v2.2.X/">
+        
+        2.2.X</a>
+      </li>
+                </ul>
+              </div>
+            </li>
           </ul>
-        </li>
+        </li> 
       </ul>
     </header>
     
     <dialog id="paletteSelectorModal" class="modal">
       <div class="modal-header">
-        <h4>Color Scheme</h4>
+        <h4>Theme Color</h4>
       </div>
       <div class="modal-content">
         <div class="color-row">
           <input type="color" id="color-picker" value="#0000ff" />
           <label for="color-picker">Primary Color</label>
         </div>
-        <button id="downloadCss" type="button" class="btn tonal">Download css style</button>
+        <button id="downloadCss" type="button" class="btn tonal mt-3">
+          Download css style
+        </button>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn text waves-effect" onclick="paletteSelectorModal.close()">Close</button>
+        <button
+          type="button"
+          class="btn text waves-effect"
+          onclick="paletteSelectorModal.close()"
+        >
+          Close
+        </button>
       </div>
     </dialog>
     <main>
-      <section class="section primary-container m-2" style="border-radius: 24px" id="index-banner">
+      <section
+        class="section primary-container m-2"
+        style="border-radius: 24px"
+        id="index-banner"
+      >
         <div class="container row py-5">
           <div class="col s12 m8 offset-m1 xl7 offset-xl1 center-on-small-only">
-            <h1 class="header" style="font-size: 4.2rem; color: var(--md-sys-color-primary)">Grid</h1>
-            <h4 class="light" style="line-height: 1.25; color: var(--md-sys-color-primary)">Use Materializes powerful grid system which uses CSS Grid to make formatting your web project easier and more comfortable.</h4>
+            <h1
+              class="header"
+              style="font-size: 4.2rem; color: var(--md-sys-color-primary)"
+            >
+              Grid
+            </h1>
+            <h4
+              class="light"
+              style="line-height: 1.25; color: var(--md-sys-color-primary)"
+            >
+              Use Materializes powerful grid system which uses CSS Grid to make formatting your web project easier and more comfortable.
+            </h4>
           </div>
         </div>
       </section>
@@ -519,17 +453,32 @@
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
             <div>
               <div id="grid-container" class="section scrollspy">
-                <p class="caption">We are using a standard 12 column fluid responsive grid system. The grid helps you layout your page in an ordered, easy fashion.</p>
+                <p class="caption">
+                  We are using a standard 12 column fluid responsive grid
+                  system. The grid helps you layout your page in an ordered,
+                  easy fashion.
+                </p>
                 <h3 class="header">Container</h3>
                 <p>
-                  The container class is not strictly part of the grid but is important in laying out content. It allows you to center your page content. The
-                  <code class="language-html">container</code> class is set to ~70% of the window width. It helps you center and contain your page content. We use the container to
-                  contain our body content.
+                  The container class is not strictly part of the grid but is
+                  important in laying out content. It allows you to center your
+                  page content. The
+                  <code class="language-html">container</code> class is set to
+                  ~70% of the window width. It helps you center and contain your
+                  page content. We use the container to contain our body
+                  content.
                 </p>
 
                 <h5>Demo</h5>
-                <p>Try the button below to see what the page looks like without containers.</p>
-                <a id="container-toggle-button" class="btn tonal waves-effect waves-light">Turn off Containers</a>
+                <p>
+                  Try the button below to see what the page looks like without
+                  containers.
+                </p>
+                <a
+                  id="container-toggle-button"
+                  class="btn tonal waves-effect waves-light"
+                  >Turn off Containers</a
+                >
 
                 <!-- Container Visual Demo -->
                 <div class="row">
@@ -566,7 +515,8 @@
                   <code class="language-html">
                     <xmp><div></div></xmp>
                   </code>
-                  tag with a <code class="language-html">container</code> class. Here's an example of how your page might be set up.
+                  tag with a <code class="language-html">container</code> class.
+                  Here's an example of how your page might be set up.
                 </p>
 
                 <pre><code class="language-html">
@@ -583,9 +533,16 @@
               <!-- Grid visual demo -->
               <div id="grid-intro" class="scrollspy">
                 <h3 class="header">Introduction</h3>
-                <p>Take a look at this section to quickly understand how the grid works!</p>
+                <p>
+                  Take a look at this section to quickly understand how the grid
+                  works!
+                </p>
                 <h5>12 Columns</h5>
-                <p>Our standard grid has 12 columns. No matter the size of the browser, each of these columns will always have an equal width.</p>
+                <p>
+                  Our standard grid has 12 columns. No matter the size of the
+                  browser, each of these columns will always have an equal
+                  width.
+                </p>
                 <div class="row">
                   <div class="col s1 grid-example">
                     <span class="flow-text">1</span>
@@ -624,7 +581,11 @@
                     <span class="flow-text">12</span>
                   </div>
                 </div>
-                <p>To get a feel of how the grid is used in HTML, take a look at the code below which will produce a similar result to the one above.</p>
+                <p>
+                  To get a feel of how the grid is used in HTML, take a look at
+                  the code below which will produce a similar result to the one
+                  above.
+                </p>
                 <pre><code class="language-html">
 <xmp>
 <div class="row">
@@ -645,17 +606,22 @@
           </code></pre>
                 <p>
                   Note: For now, just know that the
-                  <code class="language-html">s1</code> stands for small-1 which in plain English means "1 column on small screens".
+                  <code class="language-html">s1</code> stands for small-1 which
+                  in plain English means "1 column on small screens".
                 </p>
 
                 <h5>Columns live inside Rows</h5>
                 <p>
-                  Remember when you are creating your layout that all columns must be contained inside a row and that you must add the
-                  <code class="language-html">col</code> class to your inner divs to make them into columns
+                  Remember when you are creating your layout that all columns
+                  must be contained inside a row and that you must add the
+                  <code class="language-html">col</code> class to your inner
+                  divs to make them into columns
                 </p>
                 <div class="row">
                   <div class="col s12 grid-example">
-                    <span class="flow-text">This div is 12-columns wide on all screen sizes</span>
+                    <span class="flow-text"
+                      >This div is 12-columns wide on all screen sizes</span
+                    >
                   </div>
                   <div class="col s6 grid-example">
                     <span class="flow-text">6-columns (one-half)</span>
@@ -680,17 +646,23 @@
                 <h2 class="header">Offsets</h2>
                 <p>
                   To offset, simply add
-                  <code class="language-html">offset-s2</code> to the class where <code class="language-html">s</code> signifies the screen class-prefix (s = small, m = medium, l =
-                  large) and the number after is the number of columns you want to offset by.
+                  <code class="language-html">offset-s2</code> to the class
+                  where <code class="language-html">s</code> signifies the
+                  screen class-prefix (s = small, m = medium, l = large) and the
+                  number after is the number of columns you want to offset by.
                 </p>
                 <p class="red-text">
-                  Attention! This changed with v2! since we are using grid now, the offset is always calculated absolutely starting from left! If you need relative offsets, then
-                  just add empty columns to the row.
+                  Attention! This changed with v2! since we are using grid now,
+                  the offset is always calculated absolutely starting from left!
+                  If you need relative offsets, then just add empty columns to
+                  the row.
                 </p>
 
                 <div class="row">
                   <div class="col s12 grid-example">
-                    <span class="flow-text">This div is 12-columns wide on all screen sizes</span>
+                    <span class="flow-text"
+                      >This div is 12-columns wide on all screen sizes</span
+                    >
                   </div>
                   <div class="col s6 offset-s6 grid-example">
                     <span class="flow-text">6-columns (offset-by-6)</span>
@@ -751,8 +723,12 @@
               <div id="grid-gaps" class="section scrollspy">
                 <h2 class="header">Gaps</h2>
                 <p>
-                  There is a default gap between the rows (g-3). You can easily change the Gap between the Grid with the Gap-Classes. Simply add
-                  <code class="language-html">g-0</code> to <code class="language-html">g-5</code> to the element with the "row" class, to change the gap size.
+                  There is a default gap between the rows (g-3). You can easily
+                  change the Gap between the Grid with the Gap-Classes. Simply
+                  add
+                  <code class="language-html">g-0</code> to
+                  <code class="language-html">g-5</code> to the element with the
+                  "row" class, to change the gap size.
                 </p>
 
                 <p>Standard Gaps (g-3)</p>
@@ -791,18 +767,30 @@
               <!-- Grid push and pull -->
               <div id="grid-push" class="section scrollspy">
                 <h2 class="header">Push and Pull</h2>
-                <p class="red-text">Deprecated in V2.0.0, since CSS Grid is used. You can use left and right (see offsets).</p>
+                <p class="red-text">
+                  Deprecated in V2.0.0, since CSS Grid is used. You can use left
+                  and right (see offsets).
+                </p>
                 <p>
-                  You can easily change the order of your columns with push and pull. Simply add
-                  <code class="language-html">push-s2</code> or <code class="language-html">pull-s2</code> to the class where <code class="language-html">s</code> signifies the
-                  screen class-prefix (s = small, m = medium, l = large) and the number after is the number of columns you want to push or pull by.
+                  You can easily change the order of your columns with push and
+                  pull. Simply add
+                  <code class="language-html">push-s2</code> or
+                  <code class="language-html">pull-s2</code> to the class where
+                  <code class="language-html">s</code> signifies the screen
+                  class-prefix (s = small, m = medium, l = large) and the number
+                  after is the number of columns you want to push or pull by.
                 </p>
                 <div class="row">
                   <div class="col s7 push-s5 grid-example">
-                    <span style="font-size: 14px">This div is 7-columns wide on pushed to the right by 5-columns.</span>
+                    <span style="font-size: 14px"
+                      >This div is 7-columns wide on pushed to the right by
+                      5-columns.</span
+                    >
                   </div>
                   <div class="col s5 pull-s7 grid-example">
-                    <span style="font-size: 14px">5-columns wide pulled to the left by 7-columns.</span>
+                    <span style="font-size: 14px"
+                      >5-columns wide pulled to the left by 7-columns.</span
+                    >
                   </div>
                 </div>
               </div>
@@ -811,22 +799,28 @@
               <div id="grid-layouts" class="scrollspy">
                 <h3 class="header">Creating Layouts</h3>
                 <p>
-                  Here we will show you how to create some commonly used layouts with our grid system. Hopefully these will get you more comfortable with laying out elements. To
-                  keep these demos simple, the ones here will not be responsive.
+                  Here we will show you how to create some commonly used layouts
+                  with our grid system. Hopefully these will get you more
+                  comfortable with laying out elements. To keep these demos
+                  simple, the ones here will not be responsive.
                 </p>
                 <div class="row">
                   <div class="col s12 m6">
                     <h5>Section</h5>
                     <p>
-                      The section class is used for simple top and bottom padding. Just add the
-                      <code class="language-html">section</code> class to your div's containing large blocks of content.
+                      The section class is used for simple top and bottom
+                      padding. Just add the
+                      <code class="language-html">section</code> class to your
+                      div's containing large blocks of content.
                     </p>
                   </div>
                   <div class="col s12 m6">
                     <h5>Divider</h5>
                     <p>
-                      Dividers are 1 pixel lines that help break up your content. Just add the
-                      <code class="language-html">divider</code> to a div in between your content.
+                      Dividers are 1 pixel lines that help break up your
+                      content. Just add the
+                      <code class="language-html">divider</code> to a div in
+                      between your content.
                     </p>
                   </div>
                 </div>
@@ -870,8 +864,11 @@
 
                 <h5>Example Promotion Table</h5>
                 <p>
-                  If we want 3 divs that are equal size, we define the divs with a width of 4-columns, as 4+4+4 nicely adds up to 12. Inside those divs, we can put our content.
-                  Take our front page content for example. We've modified it slightly for the sake of this example.
+                  If we want 3 divs that are equal size, we define the divs with
+                  a width of 4-columns, as 4+4+4 nicely adds up to 12. Inside
+                  those divs, we can put our content. Take our front page
+                  content for example. We've modified it slightly for the sake
+                  of this example.
                 </p>
                 <div class="row">
                   <div class="col s4">
@@ -879,8 +876,10 @@
                       <i class="material-icons">flash_on</i>
                       <p class="promo-caption">Speeds up development</p>
                       <p class="light center">
-                        Most of the heavy lifting is done for you to provide a default stylings that incorporate our custom components. We also refined animations and transitions
-                        to provide a smoother experience for developers.
+                        Most of the heavy lifting is done for you to provide a
+                        default stylings that incorporate our custom components.
+                        We also refined animations and transitions to provide a
+                        smoother experience for developers.
                       </p>
                     </div>
                   </div>
@@ -888,14 +887,21 @@
                     <div class="center promo promo-example">
                       <i class="material-icons">group</i>
                       <p class="promo-caption">User Experience Focused</p>
-                      <p class="light center">By utilizing elements and principles of Material Design, we were able to create a framework that focuses on User Experience.</p>
+                      <p class="light center">
+                        By utilizing elements and principles of Material Design,
+                        we were able to create a framework that focuses on User
+                        Experience.
+                      </p>
                     </div>
                   </div>
                   <div class="col s4">
                     <div class="center promo promo-example">
                       <i class="material-icons">settings</i>
                       <p class="promo-caption">Easy to work with</p>
-                      <p class="light center">We have provided detailed documentation as well as specific code examples to help new users get started.</p>
+                      <p class="light center">
+                        We have provided detailed documentation as well as
+                        specific code examples to help new users get started.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -917,7 +923,11 @@
           </code></pre>
 
                 <h5>Example Side Navigation Layout</h5>
-                <p>You can see how easy it is to create layouts using the grid system. Just remember to make sure your column numbers add up to 12 for an even layout.</p>
+                <p>
+                  You can see how easy it is to create layouts using the grid
+                  system. Just remember to make sure your column numbers add up
+                  to 12 for an even layout.
+                </p>
 
                 <div class="row">
                   <div class="col s12">
@@ -970,16 +980,24 @@
               <!-- Creating Responsive Layouts -->
               <div id="grid-responsive" class="scrollspy">
                 <h3 class="header">Creating Responsive Layouts</h3>
-                <p>Above we showed you how to layout elements using our grid system. Now we'll show you how to design your layouts so that they look great on all screen sizes.</p>
+                <p>
+                  Above we showed you how to layout elements using our grid
+                  system. Now we'll show you how to design your layouts so that
+                  they look great on all screen sizes.
+                </p>
                 <h5>Screen Sizes</h5>
                 <table class="highlight">
                   <thead>
                     <tr>
                       <th></th>
-                      <th data-field="id"><xmp>Mobile Devices <= 600px</xmp></th>
+                      <th data-field="id">
+                        <xmp>Mobile Devices <= 600px</xmp>
+                      </th>
                       <th data-field="name">Tablet Devices &gt; 600px</th>
                       <th data-field="price">Desktop Devices &gt; 992px</th>
-                      <th data-field="price">Large Desktop Devices &gt; 1200px</th>
+                      <th data-field="price">
+                        Large Desktop Devices &gt; 1200px
+                      </th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1009,17 +1027,25 @@
 
                 <h5>Adding Responsiveness</h5>
                 <p>
-                  In the previous examples, we only defined the size for small screens using <code class="language-html">"col s12"</code>. This is fine if we want a fixed layout
-                  since the rules propagate upwards. By just saying s12, we are essentially saying <code class="language-html">"col s12 m12 l12"</code>. But by explicitly defining
-                  the size we can make our website more responsive.
+                  In the previous examples, we only defined the size for small
+                  screens using <code class="language-html">"col s12"</code>.
+                  This is fine if we want a fixed layout since the rules
+                  propagate upwards. By just saying s12, we are essentially
+                  saying <code class="language-html">"col s12 m12 l12"</code>.
+                  But by explicitly defining the size we can make our website
+                  more responsive.
                 </p>
 
                 <div class="row">
                   <div class="grid-example col s12 teal lighten-2">
-                    <span class="flow-text">I am always full-width (col s12)</span>
+                    <span class="flow-text"
+                      >I am always full-width (col s12)</span
+                    >
                   </div>
                   <div class="grid-example col s12 m6 teal lighten-2">
-                    <span class="flow-text">I am full-width on mobile (col s12 m6)</span>
+                    <span class="flow-text"
+                      >I am full-width on mobile (col s12 m6)</span
+                    >
                   </div>
                 </div>
                 <pre><code class="language-html">
@@ -1033,8 +1059,10 @@
 
                 <h5>Responsive Side Navigation Layout</h5>
                 <p>
-                  In this example below, we take the same layout from above, but we make it responsive by defining how many columns the div should take up on each screen size. Try
-                  resizing your browser and watch the layout change below.
+                  In this example below, we take the same layout from above, but
+                  we make it responsive by defining how many columns the div
+                  should take up on each screen size. Try resizing your browser
+                  and watch the layout change below.
                 </p>
 
                 <div class="row">
@@ -1052,12 +1080,18 @@
                           <div id="site-layout-example-top" class="col s12">
                             <!-- <p class="flat-text-logo"></p> -->
                           </div>
-                          <div id="site-layout-example-left" class="col s12 m4 l3">
+                          <div
+                            id="site-layout-example-left"
+                            class="col s12 m4 l3"
+                          >
                             <p class="flat-text-header"></p>
                             <p class="flat-text"></p>
                             <p class="flat-text"></p>
                           </div>
-                          <div id="site-layout-example-right" class="col s12 m8 l9">
+                          <div
+                            id="site-layout-example-right"
+                            class="col s12 m8 l9"
+                          >
                             <p class="flat-text"></p>
                             <p class="flat-text"></p>
                             <p class="flat-text"></p>
@@ -1168,33 +1202,58 @@
               <div class="s12 m6 l4">
                 <h5>Help Materialize Grow</h5>
                 <p>
-                  We hope you have enjoyed using <a href="https://materializeweb.com">Materialize</a> and if you feel like it has helped you out and want to support the team you can
-                  help us by opening issues or contributing on GitHub.
+                  We hope you have enjoyed using MaterializeWeb and if you feel like
+                  it has helped you out and want to support the team you can help us
+                  by opening issues or contributing on GitHub.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" target="_blank" href="https://github.com/materializecss/materialize">Contribute</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  target="_blank"
+                  href="https://github.com/materializecss/materialize"
+                  >Build with us</a
+                >
               </div>
     
               <div class="s12 m6 l4">
                 <h5>Join the Discussion</h5>
                 <p>
-                  We have a Gitter chat room set up where you can talk directly with us. Come in and discuss new features, future goals, general problems or questions, or anything else
-                  you can think of.
+                  We have a Gitter chat room set up where you can talk directly with
+                  us. Come in and discuss new features, future goals, general
+                  problems or questions, or anything else you can think of.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" href="https://gitter.im/materializecss/materialize" target="_blank">Chat</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  href="https://gitter.im/materializecss/materialize"
+                  target="_blank"
+                  >Chat with us</a
+                >
               </div>
     
               <div class="s12 m6 l4" style="overflow: hidden">
                 <h5>Star us</h5>
                 <div>
-                  <a href="https://github.com/materializecss/materialize" target="_blank">
-                    <img style="width: 42%" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/materializecss/materialize" />
+                  <a
+                    href="https://github.com/materializecss/materialize"
+                    target="_blank"
+                  >
+                    <img
+                      style="width: 42%"
+                      alt="GitHub Repo stars"
+                      src="https://img.shields.io/github/stars/materializecss/materialize"
+                    />
                   </a>
                 </div>
     
                 <!-- Ad Placements -->
                 <div style="width: 100%; background-color: #f883">
                   <div style="height: 90px; width: 100%">
-                    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378" crossorigin="anonymous"></script>
+                    <script
+                      async
+                      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378"
+                      crossorigin="anonymous"
+                    ></script>
                     <ins
                       class="adsbygoogle"
                       style="display: block"
@@ -1217,12 +1276,16 @@
               <script>
                 document.write(new Date().getFullYear());
               </script>
-              &nbsp;Materialize, All rights reserved.<a class="right" target="_blank" href="https://github.com/materializecss/materialize/blob/main/LICENSE">MIT License</a>
+              &nbsp;Materialize, All rights reserved.<a
+                class="right"
+                target="_blank"
+                href="https://github.com/materializecss/materialize/blob/main/LICENSE"
+                >MIT License</a
+              >
             </div>
           </div>
         </div>
       </div>
     </footer>
-    
   </body>
 </html>

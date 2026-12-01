@@ -22,11 +22,18 @@
     <link rel="icon" href="images/favicon/favicon-32x32.png" sizes="32x32" />
     <!--  Android 5 Chrome Color-->
     <!--<meta name="theme-color" content="#EE6E73" />-->
-    <style>
-      @import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i");
-    </style>
+    <style>@import "https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i";</style>
     
     <!-- CSS-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.colors.min.css"
+    />
+    
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
@@ -39,8 +46,9 @@
       const theme = localStorage.getItem("theme");
       if (theme) document.documentElement.setAttribute("theme", theme);
     </script>
-    <script type="module" crossorigin src="/assets/main-a1677ca0.js"></script>
-    <link rel="stylesheet" href="/assets/main-606ec849.css">
+    <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/js/materialize.min.js"></script>
+    <script type="module" crossorigin src="/assets/main-Dk89YWCf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-TRM-5TAk.css">
   </head>
   <body>
     <header>
@@ -51,10 +59,19 @@
         <nav class="nav navbar">
           <div class="nav-wrapper primary">
             <a class="brand-logo">Date Picker</a>
-            <a class="sidenav-trigger" href="#" data-target="nav-mobile"><i class="material-icons">menu</i></a>
-            <ul class="right">
+            <a class="sidenav-trigger" href="#" data-target="nav-mobile"
+              ><i class="material-icons">menu</i></a
+            >
+    
+            <ul style="margin-left: 300px" class="right">
               <li>
-                <a href="" onclick="paletteSelectorModal.showModal(); return false;">
+                <a
+                  href=""
+                  onclick="
+                    paletteSelectorModal.showModal();
+                    return false;
+                  "
+                >
                   <i class="material-icons">palette</i>
                 </a>
               </li>
@@ -64,12 +81,28 @@
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://github.com/materializecss/materialize" target="_blank" rel="noopener" title="Check out our GitHub">
-                  <img src="images/github.svg" alt="GitHub logo" style="height: 20px" />
+                <a
+                  class="ext-link"
+                  href="https://github.com/materializecss/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Check out our GitHub"
+                >
+                  <img
+                    src="images/github.svg"
+                    alt="GitHub logo"
+                    style="height: 20px"
+                  />
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://opencollective.com/materialize" target="_blank" rel="noopener" title="Support us via OpenCollective">
+                <a
+                  class="ext-link"
+                  href="https://opencollective.com/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Support us via OpenCollective"
+                >
                   <img src="images/opencollective.svg" alt="Open Collective logo" />
                 </a>
               </li>
@@ -82,14 +115,25 @@
       <ul class="sidenav sidenav-fixed" id="nav-mobile">
         <li class="logo">
           <a class="brand-logo" id="logo-container" href="/">
-            <img id="front-page-logo" src="images/materialize.svg" alt="Materialize Web Logo" />
+            <img
+              id="front-page-logo"
+              src="images/materialize.svg"
+              alt="Materialize Web Logo"
+            />
             Materialize
           </a>
         </li>
     
         <li class="search">
           <div class="search-wrapper">
-            <input class="search-docs" id="search" type="search" placeholder="Search" autocomplete="off" autofocus /><i class="material-icons">search</i>
+            <input
+              class="search-docs"
+              id="search"
+              type="search"
+              placeholder="Search"
+              autocomplete="off"
+              autofocus
+            /><i class="material-icons">search</i>
           </div>
         </li>
     
@@ -130,10 +174,6 @@
         <a href="pulse.html">
         
         Pulse</a>
-      </li><li class="">
-        <a href="sass.html">
-        
-        Sass</a>
       </li><li class="">
         <a href="shadow.html">
         
@@ -335,50 +375,75 @@
         <a href="mobile.html">
         <span class="material-icons">mobile_friendly</span>
         Mobile</a>
-      </li> 
-    
-        <li class="version">
-          <a class="dropdown-trigger" href="#" data-target="version-dropdown">
-            <!-- svg -->
-            v2.2.2 (Latest)
-            <svg class="caret" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7 10l5 5 5-5z"></path>
-              <path d="M0 0h24v24H0z" fill="none"></path>
-            </svg>
-          </a>
-          <ul class="dropdown-content" id="version-dropdown">
-            <li><a href="/version/v2.2.2/">v2.2.2 (Latest)</a></li>
-            <li><a href="/version/v2.2.1/">v2.2.1</a></li>
-            <li><a href="/version/v2.1.1/">v2.1.1</a></li>
-            <li><a>2.1.0</a></li>
-            <li><a>2.0.4</a></li>
-            <li><a>2.0.3-alpha</a></li>
+      </li>  <li>
+          <ul class="collapsible collapsible-accordion">
+            <li class="">
+              <a class="collapsible-header waves-effect">
+              
+              Versions
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li class="">
+        <a href="/version/v2.3.X/">
+        
+        2.3.X</a>
+      </li><li class="">
+        <a href="/version/v2.2.X/">
+        
+        2.2.X</a>
+      </li>
+                </ul>
+              </div>
+            </li>
           </ul>
-        </li>
+        </li> 
       </ul>
     </header>
     
     <dialog id="paletteSelectorModal" class="modal">
       <div class="modal-header">
-        <h4>Color Scheme</h4>
+        <h4>Theme Color</h4>
       </div>
       <div class="modal-content">
         <div class="color-row">
           <input type="color" id="color-picker" value="#0000ff" />
           <label for="color-picker">Primary Color</label>
         </div>
-        <button id="downloadCss" type="button" class="btn tonal">Download css style</button>
+        <button id="downloadCss" type="button" class="btn tonal mt-3">
+          Download css style
+        </button>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn text waves-effect" onclick="paletteSelectorModal.close()">Close</button>
+        <button
+          type="button"
+          class="btn text waves-effect"
+          onclick="paletteSelectorModal.close()"
+        >
+          Close
+        </button>
       </div>
     </dialog>
     <main>
-      <section class="section primary-container m-2" style="border-radius: 24px" id="index-banner">
+      <section
+        class="section primary-container m-2"
+        style="border-radius: 24px"
+        id="index-banner"
+      >
         <div class="container row py-5">
           <div class="col s12 m8 offset-m1 xl7 offset-xl1 center-on-small-only">
-            <h1 class="header" style="font-size: 4.2rem; color: var(--md-sys-color-primary)">Date Picker</h1>
-            <h4 class="light" style="line-height: 1.25; color: var(--md-sys-color-primary)">Select single or multiple dates, ranges and more.</h4>
+            <h1
+              class="header"
+              style="font-size: 4.2rem; color: var(--md-sys-color-primary)"
+            >
+              Date Picker
+            </h1>
+            <h4
+              class="light"
+              style="line-height: 1.25; color: var(--md-sys-color-primary)"
+            >
+              Select single or multiple dates, ranges and more.
+            </h4>
           </div>
         </div>
       </section>
@@ -387,7 +452,12 @@
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
             <div id="date-picker" class="section scrollspy">
               <div class="input-field">
-                <input id="birthdate" type="text" class="datepicker" placeholder=" " />
+                <input
+                  id="birthdate"
+                  type="text"
+                  class="datepicker"
+                  placeholder=" "
+                />
                 <label for="birthdate">Birthdate</label>
               </div>
 
@@ -419,19 +489,28 @@
                       <td>autoClose</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td><span class="red-text">DEPRECATED</span> Automatically close picker when date is selected.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Automatically
+                        close picker when date is selected.
+                      </td>
                     </tr>
                     <tr>
                       <td>format</td>
                       <td>String || Function</td>
                       <td>'mmm dd, yyyy'</td>
-                      <td>The date output format for the input field value or a function taking the date and outputting the formatted date string.</td>
+                      <td>
+                        The date output format for the input field value or a
+                        function taking the date and outputting the formatted
+                        date string.
+                      </td>
                     </tr>
                     <tr>
                       <td>parse</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td>Used to create date object from current input string.</td>
+                      <td>
+                        Used to create date object from current input string.
+                      </td>
                     </tr>
                     <tr>
                       <td>defaultDate</td>
@@ -479,7 +558,10 @@
                       <td>yearRange</td>
                       <td>Number || Array</td>
                       <td>10</td>
-                      <td>Number of years either side, or array of upper/lower range.</td>
+                      <td>
+                        Number of years either side, or array of upper/lower
+                        range.
+                      </td>
                     </tr>
                     <tr>
                       <td>yearRangeReverse</td>
@@ -503,13 +585,20 @@
                       <td>showDaysInNextAndPreviousMonths</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td>Render days of the calendar grid that fall in the next or previous month.</td>
+                      <td>
+                        Render days of the calendar grid that fall in the next
+                        or previous month.
+                      </td>
                     </tr>
                     <tr>
                       <td>container</td>
                       <td>Element || String</td>
                       <td>null</td>
-                      <td>Specify a DOM element OR selector for a DOM element to render the calendar in, by default it will be placed before the input.</td>
+                      <td>
+                        Specify a DOM element OR selector for a DOM element to
+                        render the calendar in, by default it will be placed
+                        before the input.
+                      </td>
                     </tr>
                     <tr>
                       <td>showClearBtn</td>
@@ -527,25 +616,37 @@
                       <td>events</td>
                       <td>Array</td>
                       <td>[]</td>
-                      <td>An array of string returned by `Date.toDateString()`, indicating there are events in the specified days.</td>
+                      <td>
+                        An array of string returned by `Date.toDateString()`,
+                        indicating there are events in the specified days.
+                      </td>
                     </tr>
                     <tr>
                       <td>onSelect</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td>Callback function when date is selected, first parameter is the newly selected date.</td>
+                      <td>
+                        Callback function when date is selected, first parameter
+                        is the newly selected date.
+                      </td>
                     </tr>
                     <tr>
                       <td>onOpen</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function when Datepicker is opened.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function when Datepicker is opened.
+                      </td>
                     </tr>
                     <tr>
                       <td>onClose</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function when Datepicker is closed.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function when Datepicker is closed.
+                      </td>
                     </tr>
                     <tr>
                       <td>isDateRange</td>
@@ -557,13 +658,17 @@
                       <td>dateRangeEndEl</td>
                       <td>Selector</td>
                       <td>null</td>
-                      <td>(optional) selector for defined end date HTML element.</td>
+                      <td>
+                        (optional) selector for defined end date HTML element.
+                      </td>
                     </tr>
                     <tr>
                       <td>openByDefault</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td>Condition show the datepicker in open state by default.</td>
+                      <td>
+                        Condition show the datepicker in open state by default.
+                      </td>
                     </tr>
                     <tr>
                       <td>onInputInteraction</td>
@@ -577,7 +682,9 @@
 
               <div class="section">
                 <h5>Date format options</h5>
-                <p>Use these in the format option to customize your date string.</p>
+                <p>
+                  Use these in the format option to customize your date string.
+                </p>
                 <table class="striped">
                   <thead>
                     <tr>
@@ -600,12 +707,16 @@
                     </tr>
                     <tr>
                       <td>ddd</td>
-                      <td>Day of the week in short form set by the i18n option.</td>
+                      <td>
+                        Day of the week in short form set by the i18n option.
+                      </td>
                       <td>Sun-Sat</td>
                     </tr>
                     <tr>
                       <td>dddd</td>
-                      <td>Day of the week in full form set by the i18n option.</td>
+                      <td>
+                        Day of the week in full form set by the i18n option.
+                      </td>
                       <td>Sunday-Saturday</td>
                     </tr>
                     <tr>
@@ -620,12 +731,16 @@
                     </tr>
                     <tr>
                       <td>mmm</td>
-                      <td>Month of the year in short form set by the i18n option.</td>
+                      <td>
+                        Month of the year in short form set by the i18n option.
+                      </td>
                       <td>Jan-Dec</td>
                     </tr>
                     <tr>
                       <td>mmmm</td>
-                      <td>Month of the year in full form set by the i18n option.</td>
+                      <td>
+                        Month of the year in full form set by the i18n option.
+                      </td>
                       <td>January-December</td>
                     </tr>
                     <tr>
@@ -692,8 +807,7 @@
   'November',
   'December'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -714,8 +828,7 @@
   'Nov',
   'Dec'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -731,8 +844,7 @@
   'Friday',
   'Saturday'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -748,8 +860,7 @@
   'Fri',
   'Sat'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -775,7 +886,9 @@
                     <tr>
                       <td>el</td>
                       <td>Element</td>
-                      <td>The input element the plugin was initialized with.</td>
+                      <td>
+                        The input element the plugin was initialized with.
+                      </td>
                     </tr>
                     <tr>
                       <td>options</td>
@@ -800,7 +913,10 @@
                 <h5>Methods</h5>
 
                 <blockquote>
-                  <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                  <p>
+                    All the methods are called on the plugin instance. You can
+                    get the plugin instance like this:
+                  </p>
                   <pre><code class="language-javascript col s12">const instance = M.Datepicker.getInstance(elem);</code></pre>
                 </blockquote>
 
@@ -854,33 +970,58 @@
               <div class="s12 m6 l4">
                 <h5>Help Materialize Grow</h5>
                 <p>
-                  We hope you have enjoyed using <a href="https://materializeweb.com">Materialize</a> and if you feel like it has helped you out and want to support the team you can
-                  help us by opening issues or contributing on GitHub.
+                  We hope you have enjoyed using MaterializeWeb and if you feel like
+                  it has helped you out and want to support the team you can help us
+                  by opening issues or contributing on GitHub.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" target="_blank" href="https://github.com/materializecss/materialize">Contribute</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  target="_blank"
+                  href="https://github.com/materializecss/materialize"
+                  >Build with us</a
+                >
               </div>
     
               <div class="s12 m6 l4">
                 <h5>Join the Discussion</h5>
                 <p>
-                  We have a Gitter chat room set up where you can talk directly with us. Come in and discuss new features, future goals, general problems or questions, or anything else
-                  you can think of.
+                  We have a Gitter chat room set up where you can talk directly with
+                  us. Come in and discuss new features, future goals, general
+                  problems or questions, or anything else you can think of.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" href="https://gitter.im/materializecss/materialize" target="_blank">Chat</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  href="https://gitter.im/materializecss/materialize"
+                  target="_blank"
+                  >Chat with us</a
+                >
               </div>
     
               <div class="s12 m6 l4" style="overflow: hidden">
                 <h5>Star us</h5>
                 <div>
-                  <a href="https://github.com/materializecss/materialize" target="_blank">
-                    <img style="width: 42%" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/materializecss/materialize" />
+                  <a
+                    href="https://github.com/materializecss/materialize"
+                    target="_blank"
+                  >
+                    <img
+                      style="width: 42%"
+                      alt="GitHub Repo stars"
+                      src="https://img.shields.io/github/stars/materializecss/materialize"
+                    />
                   </a>
                 </div>
     
                 <!-- Ad Placements -->
                 <div style="width: 100%; background-color: #f883">
                   <div style="height: 90px; width: 100%">
-                    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378" crossorigin="anonymous"></script>
+                    <script
+                      async
+                      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378"
+                      crossorigin="anonymous"
+                    ></script>
                     <ins
                       class="adsbygoogle"
                       style="display: block"
@@ -903,12 +1044,16 @@
               <script>
                 document.write(new Date().getFullYear());
               </script>
-              &nbsp;Materialize, All rights reserved.<a class="right" target="_blank" href="https://github.com/materializecss/materialize/blob/main/LICENSE">MIT License</a>
+              &nbsp;Materialize, All rights reserved.<a
+                class="right"
+                target="_blank"
+                href="https://github.com/materializecss/materialize/blob/main/LICENSE"
+                >MIT License</a
+              >
             </div>
           </div>
         </div>
       </div>
     </footer>
-    
   </body>
 </html>
