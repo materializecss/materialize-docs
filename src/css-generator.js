@@ -1,4 +1,4 @@
-import { Scheme, hexFromArgb } from "@material/material-color-utilities";
+import { hexFromArgb } from "@material/material-color-utilities";
 
 export class CssGenerator {
   constructor(theme) {}

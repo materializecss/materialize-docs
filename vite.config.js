@@ -2,7 +2,7 @@ import { globSync } from "glob";
 import path, { resolve } from "path";
 import handlebars from "vite-plugin-handlebars";
 import { fileURLToPath } from "node:url";
-import { config } from "./config.materialize.js";
+import { config } from "./src/config.materialize.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -51,32 +51,7 @@ function getMenuItem(item) {
 
 export default {
   root: "./src",
-  // css: {
-  //   preprocessorOptions: {
-  //     scss: {
-  //       api: "modern-compiler",
-  //       silenceDeprecations: ["import"],
-  //       loadPaths: [resolve(__dirname, "node_modules")],
-  //       importers: [
-  //         {
-  //           findFileUrl(url) {
-  //             if (url.includes("normalize.css")) {
-  //               return new URL(
-  //                 `file://${resolve(__dirname, "node_modules/normalize.css/normalize.css")}`,
-  //               );
-  //             }
-  //             if (url.includes("appbar.css")) {
-  //               return new URL(
-  //                 `file://${resolve(__dirname, "src/appbar/appbar.css")}`,
-  //               );
-  //             }
-  //             return null;
-  //           },
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
+  appType: "mpa",
   plugins: [
     handlebars({
       context(pagePath) {
@@ -93,7 +68,7 @@ export default {
       helpers: {
         getmenu: (item) => getMenuItem(item),
       },
-      partialDirectory: resolve(__dirname, "partials"),
+      partialDirectory: resolve(__dirname, "src/partials"),
     }),
   ],
   build: {

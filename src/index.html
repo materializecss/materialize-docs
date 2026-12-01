@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     {{> head }}
+
     <style>
       .current-version-number {
         font-size: 1.5rem;
@@ -24,15 +25,33 @@
       }
 
       .slogan {
-        font-size: 1.75rem;
+        font-size: 1.6rem;
         line-height: 1.25;
         margin: 0;
-        margin-top: 1rem;
-        margin-bottom: 3rem;
+        margin-top: 2em;
+        margin-bottom: 3em;
+        opacity: 0.5;
       }
 
       .materialize-benefits .card {
         padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .materialize-benefits .card-illustration {
+        width: 100%;
+        height: 90px;
+        margin-bottom: 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .materialize-benefits .card-illustration svg {
+        max-height: 100%;
+        width: auto;
       }
 
       .materialize-benefits h2 {
@@ -43,28 +62,16 @@
 
       .materialize-benefits p {
         font-size: 1rem;
+        margin-bottom: 0;
       }
 
       .sponsors h3 {
         font-size: 1.75rem;
         font-weight: 500;
       }
-      /*
-      @media #{$medium-and-down} {
-        .intro {
-          padding: 3rem 0;
-        }
-        footer.page-footer .container {
-          text-align: center;
-        }
-         .github-commit {
-          text-align: center;
-        }
-      }
-      */
+
       .github-commit {
         color: var(--font-color-medium);
-        /*border-top: 1px solid $border-color;*/
         padding: 14px 0;
         height: 64px;
         line-height: 36px;
@@ -104,7 +111,7 @@
         background-image: linear-gradient(
           var(--bg-color),
           var(--md-sys-color-primary)
-        ); /* hsl(252, 59%, 63%) */
+        );
         animation: rotate var(--speed) var(--easing) alternate infinite;
         border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
       }
@@ -140,9 +147,20 @@
               />
               <h1 class="header mb-0">Materialize</h1>
               <p class="slogan">
-                Simple. Built on open source. The responsive front-end library
-                based on Material Design from Google.
+                Build modern, responsive websites effortlessly with Materialize
+                — the open-source, community-driven CSS framework bringing
+                Material Design to the web.
               </p>
+              <small>Current version</small>
+              <div
+                style="
+                  font-size: 1.75em;
+                  margin-bottom: 3em;
+                  font-family: monospace;
+                "
+              >
+                2.4.0
+              </div>
             </div>
             <!-- Call to Action -->
             <div
@@ -155,9 +173,8 @@
             >
               <a
                 tabindex="0"
-                class="btn filled rounded btn-large z-depth-1 waves-effect waves-light"
+                class="btn tonal rounded btn-large z-depth-1 waves-effect waves-light"
                 href="getting-started.html"
-                id="download-button"
                 >Get started</a
               >
               <a
@@ -212,72 +229,235 @@
           <div class="row">
             <div class="s12 m10 offset-m1">
               <div class="row materialize-benefits" style="gap: 1rem">
+                <!-- Benefit 1: Ultra Fast -->
                 <div class="s12 m6 l4 card">
-                  <h2>Ultra Fast</h2>
-                  <p>
-                    Using VanillaJS and as less dependecies as possible to keep
-                    it fast and simple. We use TypeScript since it builds upon
-                    JavaScript and it enhances the type- and code safety.
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <circle
+                          cx="60"
+                          cy="45"
+                          r="35"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <path
+                          d="M45 45L65 30V40H75L55 60V50H45V45Z"
+                          fill="var(--md-sys-color-primary, #6750A4)"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Ultra Fast</h2>
+                    <p>
+                      Built with Vanilla JS and minimal dependencies to keep
+                      things lightweight and simple—ensuring low overhead and
+                      blazing-fast load times.
+                    </p>
+                  </div>
                 </div>
 
+                <!-- Benefit 2: Quick Integration -->
                 <div class="s12 m6 l4 card">
-                  <h2>Quick integration</h2>
-                  <p>
-                    You dont have to learn or integrate any new or crappy stuff.
-                    Goal here is to stick to the roots. Just copy and paste from
-                    the documentation and you are good to go!
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          x="30"
+                          y="25"
+                          width="60"
+                          height="40"
+                          rx="6"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <path
+                          d="M45 45H75M60 35V55"
+                          stroke="var(--md-sys-color-primary, #6750A4)"
+                          stroke-width="4"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Quick Integration</h2>
+                    <p>
+                      No complex build tools or steep learning curves. We stick
+                      to the web's roots: just copy and paste from the
+                      documentation and you're ready to go!
+                    </p>
+                  </div>
                 </div>
 
+                <!-- Benefit 3: Responsive & Accessible -->
                 <div class="s12 m6 l4 card">
-                  <h2>Responsive and accessible</h2>
-                  <p>
-                    Most of the Features which work event without JavaScript.
-                    Components should be useable by mobile devices and easily
-                    accessible by keyboard too. Try it out!
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          x="25"
+                          y="20"
+                          width="70"
+                          height="45"
+                          rx="4"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <rect
+                          x="45"
+                          y="45"
+                          width="30"
+                          height="15"
+                          rx="2"
+                          fill="var(--md-sys-color-primary, #6750A4)"
+                        />
+                        <circle
+                          cx="60"
+                          cy="35"
+                          r="6"
+                          fill="var(--md-sys-color-primary, #6750A4)"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Responsive & Accessible</h2>
+                    <p>
+                      Most features work even without JavaScript. Every
+                      component is designed to be mobile-friendly and easily
+                      navigable via keyboard. Give it a try!
+                    </p>
+                  </div>
                 </div>
 
+                <!-- Benefit 4: Simple & Clean Design -->
                 <div class="s12 m6 l4 card">
-                  <h2>Simple and clean Design</h2>
-                  <p>
-                    User centric approach with established design principles
-                    mainly from
-                    <a target="_blank" href="https://m3.material.io"
-                      >Googles Material guidelines</a
-                    >. Our Components should work on nearly every device with a
-                    monitor.
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <circle
+                          cx="60"
+                          cy="45"
+                          r="30"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <path
+                          d="M48 45L56 53L72 37"
+                          stroke="var(--md-sys-color-primary, #6750A4)"
+                          stroke-width="4"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Simple & Clean Design</h2>
+                    <p>
+                      A user-centric approach built on established principles
+                      from Google's Material Design guidelines—crafted to look
+                      great on virtually any screen.
+                    </p>
+                  </div>
                 </div>
 
+                <!-- Benefit 5: Thriving Community -->
                 <div class="s12 m6 l4 card">
-                  <h2>Awesome Community</h2>
-                  <p>
-                    User centric approach with many members all around the
-                    world, which help bring Materialize forward and improve
-                    usability for everyone on the web. You can be a part too!
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <circle
+                          cx="45"
+                          cy="40"
+                          r="12"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <circle
+                          cx="75"
+                          cy="40"
+                          r="12"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <path
+                          d="M30 65C30 55 37 50 45 50C53 50 60 55 60 65"
+                          stroke="var(--md-sys-color-primary, #6750A4)"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M60 65C60 55 67 50 75 50C83 50 90 55 90 65"
+                          stroke="var(--md-sys-color-primary, #6750A4)"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Thriving Community</h2>
+                    <p>
+                      Backed by contributors from around the world working
+                      together to advance Materialize and improve web usability
+                      for everyone. Join us!
+                    </p>
+                  </div>
                 </div>
 
+                <!-- Benefit 6: Easily Extensible -->
                 <div class="s12 m6 l4 card">
-                  <h2>Extensible</h2>
-                  <p>
-                    Component cutsomization should be possible by yourself. To
-                    help growing this project, you can
-                    <a
-                      href="https://github.com/materializecss/materialize"
-                      target="_blank"
-                      >join the community</a
-                    >
-                    and ask for support or you can easily
-                    <a
-                      target="_blank"
-                      href="https://github.com/materializecss/materialize/issues"
-                      >create an issue</a
-                    >
-                    to move Materialize forward.
-                  </p>
+                  <div>
+                    <div class="card-illustration">
+                      <svg
+                        viewBox="0 0 120 90"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          x="35"
+                          y="30"
+                          width="30"
+                          height="30"
+                          rx="4"
+                          fill="currentColor"
+                          fill-opacity="0.08"
+                        />
+                        <rect
+                          x="55"
+                          y="45"
+                          width="30"
+                          height="30"
+                          rx="4"
+                          fill="var(--md-sys-color-primary, #6750A4)"
+                          fill-opacity="0.2"
+                        />
+                        <path
+                          d="M70 50L75 60H65L70 50Z"
+                          fill="var(--md-sys-color-primary, #6750A4)"
+                        />
+                      </svg>
+                    </div>
+                    <h2>Easily Extensible</h2>
+                    <p>
+                      Customize components to fit your exact needs. Want to help
+                      grow the project? Join the community for support or open
+                      an issue to help move Materialize forward.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -290,11 +470,10 @@
         <div class="section">
           <div class="row">
             <div class="s12 m10 offset-m1">
-              <h3>
-                Materialize is free and open-source. This is made possible by
-                our awesome sponsors.
+              <h3 style="font-size: 1.5em; text-align: center">
+                Materialize is free and open-source, made possible by our
+                generous sponsors.
               </h3>
-
               <div class="row my-5" style="gap: 2rem; align-items: center">
                 <div class="s6 m2 offset-m4 center">
                   <a href="https://www.rumya.ch" target="_blank">
@@ -323,12 +502,12 @@
                   class="btn tonal"
                   target="_blank"
                   href="https://opencollective.com/materialize"
-                  >Become a sponsor</a
+                  >Support this project</a
                 >
               </div>
               <p class="center">
-                Materialize development is provided by an international team.
-                Thanks for supporting us! ❤️
+                Developed and maintained by an international team of
+                contributors. Thank you for your support! ❤️
               </p>
             </div>
           </div>

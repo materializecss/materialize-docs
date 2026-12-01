@@ -32,12 +32,11 @@ footer {
   height: 65px;
   display: flex;
   gap: 1rem;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
 }
-
 .sidenav #front-page-logo {
   display: inline-block;
-  height: 24px;
+  height: 32px;
   object-fit: contain;
   pointer-events: none;
 }
@@ -46,7 +45,6 @@ footer {
   a.sidenav-trigger.top-nav {
     left: 0;
   }
-
   ul.sidenav.sidenav-fixed {
     border: 0;
   }
@@ -56,7 +54,6 @@ footer {
   nav .nav-wrapper {
     text-align: center;
   }
-
   nav .nav-wrapper a.page-title {
     font-size: 36px;
   }
@@ -75,17 +72,14 @@ footer {
 #index-banner {
   border-bottom: 1px solid var(--md-sys-color-outline-variant);
 }
-
 #index-banner .container {
   position: relative;
 }
-
 #index-banner h4 {
   margin-bottom: 40px;
   line-height: 44px;
   color: var(--md-sys-color-on-background);
 }
-
 #index-banner h1 {
   margin-top: 16px;
 }
@@ -94,9 +88,13 @@ footer {
   #index-banner h1 {
     margin-top: 1rem;
   }
-
   #index-banner h4 {
     margin-bottom: 15px;
+  }
+  header,
+  main,
+  footer {
+    padding-left: 0;
   }
 }
 
@@ -104,6 +102,15 @@ footer {
   #index-banner h4 {
     margin-bottom: 0;
   }
+  header,
+  main,
+  footer {
+    padding-left: 0;
+  }
+}
+
+.primary-container {
+  padding-top: 5em;
 }
 
 /* --------- Code Styling */
@@ -159,7 +166,6 @@ pre:has(code) {
 footer {
   font-size: 0.9rem;
 }
-
 footer .footer-copyright,
 footer .footer-copyright a {
   color: var(--md-sys-color-on-surface-variant);
@@ -171,11 +177,9 @@ footer .footer-copyright a {
   position: relative;
   margin-top: 42px;
 }
-
 .toc-wrapper.pin-bottom {
   margin-top: 84px;
 }
-
 ul.table-of-contents {
   margin-top: 0;
   padding-top: 48px;
@@ -189,14 +193,12 @@ ul.table-of-contents {
   margin: 5px 0;
   z-index: 2;
 }
-
 #nav-mobile li.search .search-wrapper {
   color: var(--md-sys-color-on-surface-variant);
   margin-top: -1px;
   transition: margin 0.25s ease;
   position: relative;
 }
-
 #nav-mobile li.search .search-wrapper input#search {
   background-color: transparent;
   border: 1px solid var(--md-sys-color-outline-variant);
@@ -210,12 +212,10 @@ ul.table-of-contents {
   box-sizing: border-box;
   height: 32px;
 }
-
 #nav-mobile li.search .search-wrapper input#search:focus {
   outline: none;
   box-shadow: none;
 }
-
 #nav-mobile li.search .search-wrapper i.material-icons,
 #nav-mobile li.search .search-wrapper i.material-symbols-outlined,
 #nav-mobile li.search .search-wrapper i.material-symbols-rounded,
@@ -256,12 +256,10 @@ ul.table-of-contents {
   white-space: nowrap;
   display: block;
 }
-
 .search-results a.focused {
   background-color: rgba(0, 0, 0, 0.12);
   outline: none;
 }
-
 .search-results a:hover {
   background-color: rgba(0, 0, 0, 0.04);
   outline: none;
@@ -273,7 +271,6 @@ ul.table-of-contents {
   max-height: 300px;
   opacity: 1;
 }
-
 #download-thanks.is-closed {
   opacity: 0;
   max-height: 0;

@@ -1,4 +1,4 @@
-import { config } from "../config.materialize";
+import { config } from "/config.materialize";
 import "./style.css";
 //import { argbFromHex, themeFromSourceColor } from "@material/material-color-utilities";
 import { Themes } from "./themes";
@@ -108,16 +108,16 @@ document.addEventListener("DOMContentLoaded", () => {
       url: el.url,
     }));
 
-    // Autocomplete.init(searchInput, {
-    //   minLength: 1,
-    //   data: pages,
-    //   onAutocomplete: (items) => {
-    //     if (items.length === 1) {
-    //       const targetItem = items[0];
-    //       document.location.href = targetItem["url"];
-    //     }
-    //   },
-    // });
+    M.Autocomplete.init(searchInput, {
+      minLength: 1,
+      data: pages,
+      onAutocomplete: (items) => {
+        if (items.length === 1) {
+          const targetItem = items[0];
+          document.location.href = targetItem["url"];
+        }
+      },
+    });
   }
 
   // Github Latest Commit
@@ -157,6 +157,57 @@ document.addEventListener("DOMContentLoaded", () => {
   const nav = document.querySelector("nav");
   const indexBanner = document.querySelector("#index-banner");
   const tocWrappers = document.querySelectorAll(".toc-wrapper");
+
+  // Mobile Overflow
+  if (is_touch_device()) {
+    document.querySelector("#nav-mobile").style.overflow = "auto";
+  }
+
+  //---------------------------------------------------------------
+  // Theme
+  const isDarkMode = themes.isDarkMode();
+  importCodeStyle(isDarkMode);
+  themes.applyThemeProperties(isDarkMode);
+
+  function setBtnState(isDark) {
+    const themeSwitch = document.querySelector("#theme-switch");
+    if (!themeSwitch) return;
+    if (isDark) {
+      themeSwitch.classList.add("is-dark");
+      themeSwitch.querySelector("i").innerText = "light_mode";
+      themeSwitch.title = "Switch to light mode";
+      return;
+    }
+    themeSwitch.classList.remove("is-dark");
+    themeSwitch.querySelector("i").innerText = "dark_mode";
+    themeSwitch.title = "Switch to dark mode";
+  }
+  setBtnState(isDarkMode);
+
+  const themeSwitch = document.querySelector("#theme-switch");
+  themeSwitch?.addEventListener("click", (e) => {
+    e.preventDefault();
+    if (!themeSwitch.classList.contains("is-dark")) {
+      setBtnState(true);
+      themes.setDarkMode();
+    } else {
+      setBtnState(false);
+      themes.setLightMode();
+    }
+  });
+
+  const toggleColorsButton = document.getElementById("color-picker");
+  const themePrimaryColor = themes.getThemePrimaryColor();
+  if (toggleColorsButton && themePrimaryColor) {
+    toggleColorsButton.value = themePrimaryColor;
+  }
+  toggleColorsButton?.addEventListener("change", () => {
+    themes.setThemePrimaryColor(toggleColorsButton.value);
+  });
+
+  document.querySelector("#downloadCss")?.addEventListener("click", () => {
+    themes.downloadCss();
+  });
 
   // if (Pushpin) {
   //   if (nav)
@@ -228,57 +279,6 @@ document.addEventListener("DOMContentLoaded", () => {
       top: offsetTop,
       bottom: offsetTop + contentBox.height - navBox.height,
     });
-  });
-
-  // Mobile Overflow
-  if (is_touch_device()) {
-    document.querySelector("#nav-mobile").style.overflow = "auto";
-  }
-
-  //---------------------------------------------------------------
-  // Theme
-  const isDarkMode = themes.isDarkMode();
-  importCodeStyle(isDarkMode);
-  themes.applyThemeProperties(isDarkMode);
-
-  function setBtnState(isDark) {
-    const themeSwitch = document.querySelector("#theme-switch");
-    if (!themeSwitch) return;
-    if (isDark) {
-      themeSwitch.classList.add("is-dark");
-      themeSwitch.querySelector("i").innerText = "light_mode";
-      themeSwitch.title = "Switch to light mode";
-      return;
-    }
-    themeSwitch.classList.remove("is-dark");
-    themeSwitch.querySelector("i").innerText = "dark_mode";
-    themeSwitch.title = "Switch to dark mode";
-  }
-  setBtnState(isDarkMode);
-
-  const themeSwitch = document.querySelector("#theme-switch");
-  themeSwitch?.addEventListener("click", (e) => {
-    e.preventDefault();
-    if (!themeSwitch.classList.contains("is-dark")) {
-      setBtnState(true);
-      themes.setDarkMode();
-    } else {
-      setBtnState(false);
-      themes.setLightMode();
-    }
-  });
-
-  const toggleColorsButton = document.getElementById("color-picker");
-  const themePrimaryColor = themes.getThemePrimaryColor();
-  if (toggleColorsButton && themePrimaryColor) {
-    toggleColorsButton.value = themePrimaryColor;
-  }
-  toggleColorsButton?.addEventListener("change", () => {
-    themes.setThemePrimaryColor(toggleColorsButton.value);
-  });
-
-  document.querySelector("#downloadCss")?.addEventListener("click", () => {
-    themes.downloadCss();
   });
 
   //---------------------------------------------------------------

@@ -35,13 +35,13 @@ export class Themes {
   }
 
   setLightMode() {
-    this.document.documentElement.setAttribute("theme", "light");
+    document.documentElement.setAttribute("theme", "light");
     localStorage.setItem(Themes.themeModeStorageKey, "light");
     this.applyThemeProperties(false);
   }
 
   setDarkMode() {
-    this.document.documentElement.setAttribute("theme", "dark");
+    document.documentElement.setAttribute("theme", "dark");
     localStorage.setItem(Themes.themeModeStorageKey, "dark");
     this.applyThemeProperties(true);
   }

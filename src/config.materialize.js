@@ -4,7 +4,8 @@ export const config = {
       id: "index",
       url: "index.html",
       name: "Documentation",
-      description: "Materialize is a modern responsive CSS framework based on Material Design by Google.",
+      description:
+        "Materialize is a modern responsive CSS framework based on Material Design by Google.",
     },
     {
       id: "about",
@@ -16,34 +17,38 @@ export const config = {
       id: "gettingstarted",
       url: "getting-started.html",
       name: "Getting started",
-      description: "Learn how to easily start using Materialize and integrate it into your project.",
+      description:
+        "Learn how to easily start using Materialize and integrate it into your project.",
     },
     {
       id: "color",
       url: "color.html",
       name: "Color",
-      description: "Materialize offers a lot of colors which can be used in your next project.",
+      description:
+        "Materialize offers a lot of colors which can be used in your next project.",
     },
     {
       id: "grid",
       url: "grid.html",
       name: "Grid",
-      description: "Use Materializes powerful grid system which uses CSS Grid to make formatting your web project easier and more comfortable.",
+      description:
+        "Use Materializes powerful grid system which uses CSS Grid to make formatting your web project easier and more comfortable.",
     },
     {
       id: "helpers",
       url: "helpers.html",
       name: "Helpers",
-      description: "Get an overview of all helper classes for visibility and common css properties.",
+      description:
+        "Get an overview of all helper classes for visibility and common css properties.",
     },
     {
       id: "mediacss",
       url: "media-css.html",
       name: "Media Styles",
-      description: "Responsive images and videos ready to be seen on many devices.",
+      description:
+        "Responsive images and videos ready to be seen on many devices.",
     },
     { id: "pulse", url: "pulse.html", name: "Pulse" },
-    { id: "sass", url: "sass.html", name: "Sass" },
     { id: "shadow", url: "shadow.html", name: "Shadow" },
     { id: "table", url: "table.html", name: "Table" },
     { id: "transitions", url: "css-transitions.html", name: "Transitions" },
@@ -78,7 +83,8 @@ export const config = {
       id: "media",
       url: "media.html",
       name: "Media",
-      description: "Use Box and Slider to present your media content in a cool way.",
+      description:
+        "Use Box and Slider to present your media content in a cool way.",
     },
     { id: "modals", url: "modals.html", name: "Modals" },
     { id: "parallax", url: "parallax.html", name: "Parallax" },
@@ -95,7 +101,8 @@ export const config = {
       id: "pickers",
       url: "pickers.html",
       name: "Pickers",
-      description: "Controlling inputs in a more easy way and send date and time along with your form.",
+      description:
+        "Controlling inputs in a more easy way and send date and time along with your form.",
     },
     {
       id: "datepicker",
@@ -107,7 +114,8 @@ export const config = {
       id: "timepicker",
       url: "timepicker.html",
       name: "Time Picker",
-      description: "Select a single time with the support of the awesome Timepicker.",
+      description:
+        "Select a single time with the support of the awesome Timepicker.",
     },
     { id: "radiobuttons", url: "radio-buttons.html", name: "Radio Buttons" },
     { id: "range", url: "range.html", name: "Range" },
@@ -131,7 +139,6 @@ export const config = {
         { id: "helpers" },
         { id: "mediacss" },
         { id: "pulse" },
-        { id: "sass" },
         { id: "shadow" },
         { id: "table" },
         { id: "transitions" },
@@ -176,8 +183,26 @@ export const config = {
     {
       name: "Forms",
       icon: "text_fields",
-      items: [{ id: "autocomplete" }, { id: "checkboxes" }, { id: "chips" }, { id: "radiobuttons" }, { id: "range" }, { id: "select" }, { id: "switches" }, { id: "textinputs" }],
+      items: [
+        { id: "autocomplete" },
+        { id: "checkboxes" },
+        { id: "chips" },
+        { id: "radiobuttons" },
+        { id: "range" },
+        { id: "select" },
+        { id: "switches" },
+        { id: "textinputs" },
+      ],
     },
     { id: "mobile", icon: "mobile_friendly" },
+    {
+      id: "versions",
+      name: "Versions",
+      items: [
+        { id: "version", name: "2.2.2", url: "/version/v2.2.2/" },
+        { id: "version", name: "2.2.1", url: "/version/v2.2.1/" },
+        { id: "version", name: "2.1.1", url: "/version/v2.1.1/" },
+      ],
+    },
   ],
 };
