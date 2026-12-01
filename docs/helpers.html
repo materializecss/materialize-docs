@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -22,11 +22,18 @@
     <link rel="icon" href="images/favicon/favicon-32x32.png" sizes="32x32" />
     <!--  Android 5 Chrome Color-->
     <!--<meta name="theme-color" content="#EE6E73" />-->
-    <style>
-      @import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i");
-    </style>
+    <style>@import "https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i";</style>
     
     <!-- CSS-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.colors.min.css"
+    />
+    
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
@@ -39,8 +46,9 @@
       const theme = localStorage.getItem("theme");
       if (theme) document.documentElement.setAttribute("theme", theme);
     </script>
-    <script type="module" crossorigin src="/assets/main-a1677ca0.js"></script>
-    <link rel="stylesheet" href="/assets/main-606ec849.css">
+    <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/js/materialize.min.js"></script>
+    <script type="module" crossorigin src="/assets/main-Dk89YWCf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-TRM-5TAk.css">
   </head>
   <body>
     <header>
@@ -51,10 +59,19 @@
         <nav class="nav navbar">
           <div class="nav-wrapper primary">
             <a class="brand-logo">Helpers</a>
-            <a class="sidenav-trigger" href="#" data-target="nav-mobile"><i class="material-icons">menu</i></a>
-            <ul class="right">
+            <a class="sidenav-trigger" href="#" data-target="nav-mobile"
+              ><i class="material-icons">menu</i></a
+            >
+    
+            <ul style="margin-left: 300px" class="right">
               <li>
-                <a href="" onclick="paletteSelectorModal.showModal(); return false;">
+                <a
+                  href=""
+                  onclick="
+                    paletteSelectorModal.showModal();
+                    return false;
+                  "
+                >
                   <i class="material-icons">palette</i>
                 </a>
               </li>
@@ -64,12 +81,28 @@
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://github.com/materializecss/materialize" target="_blank" rel="noopener" title="Check out our GitHub">
-                  <img src="images/github.svg" alt="GitHub logo" style="height: 20px" />
+                <a
+                  class="ext-link"
+                  href="https://github.com/materializecss/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Check out our GitHub"
+                >
+                  <img
+                    src="images/github.svg"
+                    alt="GitHub logo"
+                    style="height: 20px"
+                  />
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://opencollective.com/materialize" target="_blank" rel="noopener" title="Support us via OpenCollective">
+                <a
+                  class="ext-link"
+                  href="https://opencollective.com/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Support us via OpenCollective"
+                >
                   <img src="images/opencollective.svg" alt="Open Collective logo" />
                 </a>
               </li>
@@ -82,14 +115,25 @@
       <ul class="sidenav sidenav-fixed" id="nav-mobile">
         <li class="logo">
           <a class="brand-logo" id="logo-container" href="/">
-            <img id="front-page-logo" src="images/materialize.svg" alt="Materialize Web Logo" />
+            <img
+              id="front-page-logo"
+              src="images/materialize.svg"
+              alt="Materialize Web Logo"
+            />
             Materialize
           </a>
         </li>
     
         <li class="search">
           <div class="search-wrapper">
-            <input class="search-docs" id="search" type="search" placeholder="Search" autocomplete="off" autofocus /><i class="material-icons">search</i>
+            <input
+              class="search-docs"
+              id="search"
+              type="search"
+              placeholder="Search"
+              autocomplete="off"
+              autofocus
+            /><i class="material-icons">search</i>
           </div>
         </li>
     
@@ -130,10 +174,6 @@
         <a href="pulse.html">
         
         Pulse</a>
-      </li><li class="">
-        <a href="sass.html">
-        
-        Sass</a>
       </li><li class="">
         <a href="shadow.html">
         
@@ -335,50 +375,75 @@
         <a href="mobile.html">
         <span class="material-icons">mobile_friendly</span>
         Mobile</a>
-      </li> 
-    
-        <li class="version">
-          <a class="dropdown-trigger" href="#" data-target="version-dropdown">
-            <!-- svg -->
-            v2.2.2 (Latest)
-            <svg class="caret" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7 10l5 5 5-5z"></path>
-              <path d="M0 0h24v24H0z" fill="none"></path>
-            </svg>
-          </a>
-          <ul class="dropdown-content" id="version-dropdown">
-            <li><a href="/version/v2.2.2/">v2.2.2 (Latest)</a></li>
-            <li><a href="/version/v2.2.1/">v2.2.1</a></li>
-            <li><a href="/version/v2.1.1/">v2.1.1</a></li>
-            <li><a>2.1.0</a></li>
-            <li><a>2.0.4</a></li>
-            <li><a>2.0.3-alpha</a></li>
+      </li>  <li>
+          <ul class="collapsible collapsible-accordion">
+            <li class="">
+              <a class="collapsible-header waves-effect">
+              
+              Versions
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li class="">
+        <a href="/version/v2.3.X/">
+        
+        2.3.X</a>
+      </li><li class="">
+        <a href="/version/v2.2.X/">
+        
+        2.2.X</a>
+      </li>
+                </ul>
+              </div>
+            </li>
           </ul>
-        </li>
+        </li> 
       </ul>
     </header>
     
     <dialog id="paletteSelectorModal" class="modal">
       <div class="modal-header">
-        <h4>Color Scheme</h4>
+        <h4>Theme Color</h4>
       </div>
       <div class="modal-content">
         <div class="color-row">
           <input type="color" id="color-picker" value="#0000ff" />
           <label for="color-picker">Primary Color</label>
         </div>
-        <button id="downloadCss" type="button" class="btn tonal">Download css style</button>
+        <button id="downloadCss" type="button" class="btn tonal mt-3">
+          Download css style
+        </button>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn text waves-effect" onclick="paletteSelectorModal.close()">Close</button>
+        <button
+          type="button"
+          class="btn text waves-effect"
+          onclick="paletteSelectorModal.close()"
+        >
+          Close
+        </button>
       </div>
     </dialog>
     <main>
-      <section class="section primary-container m-2" style="border-radius: 24px" id="index-banner">
+      <section
+        class="section primary-container m-2"
+        style="border-radius: 24px"
+        id="index-banner"
+      >
         <div class="container row py-5">
           <div class="col s12 m8 offset-m1 xl7 offset-xl1 center-on-small-only">
-            <h1 class="header" style="font-size: 4.2rem; color: var(--md-sys-color-primary)">Helpers</h1>
-            <h4 class="light" style="line-height: 1.25; color: var(--md-sys-color-primary)">Get an overview of all helper classes for visibility and common css properties.</h4>
+            <h1
+              class="header"
+              style="font-size: 4.2rem; color: var(--md-sys-color-primary)"
+            >
+              Helpers
+            </h1>
+            <h4
+              class="light"
+              style="line-height: 1.25; color: var(--md-sys-color-primary)"
+            >
+              Get an overview of all helper classes for visibility and common css properties.
+            </h4>
           </div>
         </div>
       </section>
@@ -388,12 +453,15 @@
             <!--  Valign Section-->
             <div id="valign" class="section scrollspy">
               <h3 class="header">Alignment</h3>
-              <p class="caption">We have easy to use classes to help you align your content.</p>
+              <p class="caption">
+                We have easy to use classes to help you align your content.
+              </p>
 
               <h5>Vertical Align</h5>
               <p>
                 You can easily vertically center things by adding the class
-                <code class="language-html">valign-wrapper</code> to the container holding the items you want to vertically align.
+                <code class="language-html">valign-wrapper</code> to the
+                container holding the items you want to vertically align.
               </p>
               <div class="valign-demo valign-wrapper">
                 <h5>This should be vertically aligned</h5>
@@ -409,7 +477,9 @@
               <h5>Text Align</h5>
               <p>
                 These classes are for horizontally aligning content:
-                <code class="language-html">.left-align</code>, <code class="language-html">.right-align</code> and <code class="language-html">.center-align</code>.
+                <code class="language-html">.left-align</code>,
+                <code class="language-html">.right-align</code> and
+                <code class="language-html">.center-align</code>.
               </p>
               <div class="talign-demo">
                 <h5 class="left-align">This should be left aligned</h5>
@@ -439,7 +509,9 @@
               <h5>Quick Floats</h5>
               <p>
                 Quickly float things by adding the class
-                <code class="language-html">left</code> or <code class="language-html">right</code> to the element. <code class="language-html">!important</code> is used to avoid
+                <code class="language-html">left</code> or
+                <code class="language-html">right</code> to the element.
+                <code class="language-html">!important</code> is used to avoid
                 specificity issues.
               </p>
               <pre><code class="language-html">
@@ -454,7 +526,10 @@
             <!--  Hiding/Showing Section-->
             <div id="hiding" class="section scrollspy">
               <h3 class="header">Hiding/Showing Content</h3>
-              <p>We provide easy to use classes to hide/show content on specific screen sizes.</p>
+              <p>
+                We provide easy to use classes to hide/show content on specific
+                screen sizes.
+              </p>
               <table class="striped">
                 <thead>
                   <tr>
@@ -471,61 +546,81 @@
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.hide-on-small-only</strong></code>
+                      <code class="language-html"
+                        ><strong>.hide-on-small-only</strong></code
+                      >
                     </td>
                     <td>Hidden for Mobile Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.hide-on-med-only</strong></code>
+                      <code class="language-html"
+                        ><strong>.hide-on-med-only</strong></code
+                      >
                     </td>
                     <td>Hidden for Tablet Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.hide-on-med-and-down</strong></code>
+                      <code class="language-html"
+                        ><strong>.hide-on-med-and-down</strong></code
+                      >
                     </td>
                     <td>Hidden for Tablet and Below</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.hide-on-med-and-up</strong></code>
+                      <code class="language-html"
+                        ><strong>.hide-on-med-and-up</strong></code
+                      >
                     </td>
                     <td>Hidden for Tablet and Above</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.hide-on-large-only</strong></code>
+                      <code class="language-html"
+                        ><strong>.hide-on-large-only</strong></code
+                      >
                     </td>
                     <td>Hidden for Desktop Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.show-on-small</strong></code>
+                      <code class="language-html"
+                        ><strong>.show-on-small</strong></code
+                      >
                     </td>
                     <td>Show for Mobile Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.show-on-medium</strong></code>
+                      <code class="language-html"
+                        ><strong>.show-on-medium</strong></code
+                      >
                     </td>
                     <td>Show for Tablet Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.show-on-large</strong></code>
+                      <code class="language-html"
+                        ><strong>.show-on-large</strong></code
+                      >
                     </td>
                     <td>Show for Desktop Only</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.show-on-medium-and-up</strong></code>
+                      <code class="language-html"
+                        ><strong>.show-on-medium-and-up</strong></code
+                      >
                     </td>
                     <td>Show for Tablet and Above</td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>.show-on-medium-and-down</strong></code>
+                      <code class="language-html"
+                        ><strong>.show-on-medium-and-down</strong></code
+                      >
                     </td>
                     <td>Show for Tablet and Below</td>
                   </tr>
@@ -543,8 +638,9 @@
             <div id="spacing" class="section scrollspy">
               <h3 class="header">Spacing</h3>
               <p>
-                These classes help space elements with margin and padding helpers for all directions. This works by combining a margin/padding prefix, a direction infix and value
-                suffix
+                These classes help space elements with margin and padding
+                helpers for all directions. This works by combining a
+                margin/padding prefix, a direction infix and value suffix
               </p>
               <h5>Prefix margin and padding modifiers</h5>
               <table class="striped">
@@ -559,13 +655,21 @@
                     <td>
                       <code class="language-html"><strong>m*</strong></code>
                     </td>
-                    <td>Modifies the margin according to the infix and suffix values. If no infix is provided, it will be applied to all directions.</td>
+                    <td>
+                      Modifies the margin according to the infix and suffix
+                      values. If no infix is provided, it will be applied to all
+                      directions.
+                    </td>
                   </tr>
                   <tr>
                     <td>
                       <code class="language-html"><strong>p*</strong></code>
                     </td>
-                    <td>Modifies the padding according to the infix and suffix values. If no infix is provided, it will be applied to all directions.</td>
+                    <td>
+                      Modifies the padding according to the infix and suffix
+                      values. If no infix is provided, it will be applied to all
+                      directions.
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -606,18 +710,27 @@
                     <td>
                       <code class="language-html"><strong>*x</strong></code>
                     </td>
-                    <td>Applies modifier to the left and right sides of the element</td>
+                    <td>
+                      Applies modifier to the left and right sides of the
+                      element
+                    </td>
                   </tr>
                   <tr>
                     <td>
                       <code class="language-html"><strong>*y</strong></code>
                     </td>
-                    <td>Applies modifier to the top and bottom sides of the element</td>
+                    <td>
+                      Applies modifier to the top and bottom sides of the
+                      element
+                    </td>
                   </tr>
                 </tbody>
               </table>
               <h5>Suffix values</h5>
-              <p>Any margin or padding modifier must be appended with one of 6 value suffixes</p>
+              <p>
+                Any margin or padding modifier must be appended with one of 6
+                value suffixes
+              </p>
               <table class="striped">
                 <thead>
                   <tr>
@@ -639,7 +752,9 @@
                       <code class="language-html"><strong>*-1</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>0.25rem</strong></code>
+                      <code class="language-html"
+                        ><strong>0.25rem</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
@@ -655,7 +770,9 @@
                       <code class="language-html"><strong>*-3</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>0.75rem</strong></code>
+                      <code class="language-html"
+                        ><strong>0.75rem</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
@@ -729,7 +846,9 @@
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-top</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-top</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>mt</strong></code>
@@ -756,12 +875,16 @@
                       <code class="language-html"><strong>mt-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>mt-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>mt-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-right</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-right</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>mr</strong></code>
@@ -788,12 +911,16 @@
                       <code class="language-html"><strong>mr-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>mr-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>mr-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-bottom</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-bottom</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>mb</strong></code>
@@ -820,12 +947,16 @@
                       <code class="language-html"><strong>mb-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>mb-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>mb-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-left</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-left</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>ml</strong></code>
@@ -852,14 +983,20 @@
                       <code class="language-html"><strong>ml-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>ml-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>ml-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-top</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-top</strong></code
+                      >
                       and
-                      <code class="language-html"><strong>margin-bottom</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-bottom</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>my</strong></code>
@@ -886,14 +1023,20 @@
                       <code class="language-html"><strong>my-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>my-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>my-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>margin-left</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-left</strong></code
+                      >
                       and
-                      <code class="language-html"><strong>margin-right</strong></code>
+                      <code class="language-html"
+                        ><strong>margin-right</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>mx</strong></code>
@@ -920,7 +1063,9 @@
                       <code class="language-html"><strong>mx-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>mx-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>mx-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
@@ -948,7 +1093,9 @@
                 <tbody>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding</strong></code>
+                      <code class="language-html"
+                        ><strong>padding</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>p</strong></code>
@@ -980,7 +1127,9 @@
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-top</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-top</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>pt</strong></code>
@@ -1007,12 +1156,16 @@
                       <code class="language-html"><strong>pt-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>pt-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>pt-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-right</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-right</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>pr</strong></code>
@@ -1039,12 +1192,16 @@
                       <code class="language-html"><strong>pr-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>pr-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>pr-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-bottom</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-bottom</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>pb</strong></code>
@@ -1071,12 +1228,16 @@
                       <code class="language-html"><strong>pb-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>pb-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>pb-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-left</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-left</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>pl</strong></code>
@@ -1103,14 +1264,20 @@
                       <code class="language-html"><strong>pl-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>pl-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>pl-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-top</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-top</strong></code
+                      >
                       and
-                      <code class="language-html"><strong>padding-bottom</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-bottom</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>py</strong></code>
@@ -1137,14 +1304,20 @@
                       <code class="language-html"><strong>py-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>py-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>py-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
                     <td>
-                      <code class="language-html"><strong>padding-left</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-left</strong></code
+                      >
                       and
-                      <code class="language-html"><strong>padding-right</strong></code>
+                      <code class="language-html"
+                        ><strong>padding-right</strong></code
+                      >
                     </td>
                     <td>
                       <code class="language-html"><strong>px</strong></code>
@@ -1171,7 +1344,9 @@
                       <code class="language-html"><strong>px-6</strong></code>
                     </td>
                     <td>
-                      <code class="language-html"><strong>px-auto</strong></code>
+                      <code class="language-html"
+                        ><strong>px-auto</strong></code
+                      >
                     </td>
                   </tr>
                   <tr>
@@ -1206,13 +1381,17 @@
               <h5>Truncation</h5>
               <p>
                 To truncate long lines of text in an ellipsis, add the class
-                <code class="language-html">truncate</code> to the tag which contains the text. See an example below of a header being truncated inside a card.
+                <code class="language-html">truncate</code> to the tag which
+                contains the text. See an example below of a header being
+                truncated inside a card.
               </p>
 
               <div class="row">
                 <div class="col s6 offset-s3 m6 offset-m3">
                   <div class="card-panel">
-                    <h4 class="truncate">This is an extremely long title that will be truncated</h4>
+                    <h4 class="truncate">
+                      This is an extremely long title that will be truncated
+                    </h4>
                   </div>
                 </div>
               </div>
@@ -1225,8 +1404,9 @@
 
               <h5>Hover</h5>
               <p>
-                The <code class="language-html">hoverable</code> is a hover class that adds an animation for box shadow as seen below. It can be used on most elements, but meant
-                for use on cards.
+                The <code class="language-html">hoverable</code> is a hover
+                class that adds an animation for box shadow as seen below. It
+                can be used on most elements, but meant for use on cards.
               </p>
               <div class="card hoverable small">
                 <div class="card-image">
@@ -1234,7 +1414,11 @@
                   <span class="card-title">Card Title</span>
                 </div>
                 <div class="card-content">
-                  <p>I am a very simple card. I am good at containing small bits of information. I am convenient because I require little markup to use effectively.</p>
+                  <p>
+                    I am a very simple card. I am good at containing small bits
+                    of information. I am convenient because I require little
+                    markup to use effectively.
+                  </p>
                 </div>
                 <div class="card-action">
                   <a href="#">This is a link</a>
@@ -1253,8 +1437,10 @@
             <div id="browser-default" class="section scrollspy">
               <h3 class="header">Browser Defaults</h3>
               <p>
-                Because we override many of the default browser styles and elements, we provide the
-                <code class="language-html">.browser-default</code> class to revert these elements to their original state.
+                Because we override many of the default browser styles and
+                elements, we provide the
+                <code class="language-html">.browser-default</code> class to
+                revert these elements to their original state.
               </p>
 
               <table class="striped">
@@ -1307,33 +1493,58 @@
               <div class="s12 m6 l4">
                 <h5>Help Materialize Grow</h5>
                 <p>
-                  We hope you have enjoyed using <a href="https://materializeweb.com">Materialize</a> and if you feel like it has helped you out and want to support the team you can
-                  help us by opening issues or contributing on GitHub.
+                  We hope you have enjoyed using MaterializeWeb and if you feel like
+                  it has helped you out and want to support the team you can help us
+                  by opening issues or contributing on GitHub.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" target="_blank" href="https://github.com/materializecss/materialize">Contribute</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  target="_blank"
+                  href="https://github.com/materializecss/materialize"
+                  >Build with us</a
+                >
               </div>
     
               <div class="s12 m6 l4">
                 <h5>Join the Discussion</h5>
                 <p>
-                  We have a Gitter chat room set up where you can talk directly with us. Come in and discuss new features, future goals, general problems or questions, or anything else
-                  you can think of.
+                  We have a Gitter chat room set up where you can talk directly with
+                  us. Come in and discuss new features, future goals, general
+                  problems or questions, or anything else you can think of.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" href="https://gitter.im/materializecss/materialize" target="_blank">Chat</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  href="https://gitter.im/materializecss/materialize"
+                  target="_blank"
+                  >Chat with us</a
+                >
               </div>
     
               <div class="s12 m6 l4" style="overflow: hidden">
                 <h5>Star us</h5>
                 <div>
-                  <a href="https://github.com/materializecss/materialize" target="_blank">
-                    <img style="width: 42%" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/materializecss/materialize" />
+                  <a
+                    href="https://github.com/materializecss/materialize"
+                    target="_blank"
+                  >
+                    <img
+                      style="width: 42%"
+                      alt="GitHub Repo stars"
+                      src="https://img.shields.io/github/stars/materializecss/materialize"
+                    />
                   </a>
                 </div>
     
                 <!-- Ad Placements -->
                 <div style="width: 100%; background-color: #f883">
                   <div style="height: 90px; width: 100%">
-                    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378" crossorigin="anonymous"></script>
+                    <script
+                      async
+                      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378"
+                      crossorigin="anonymous"
+                    ></script>
                     <ins
                       class="adsbygoogle"
                       style="display: block"
@@ -1356,12 +1567,16 @@
               <script>
                 document.write(new Date().getFullYear());
               </script>
-              &nbsp;Materialize, All rights reserved.<a class="right" target="_blank" href="https://github.com/materializecss/materialize/blob/main/LICENSE">MIT License</a>
+              &nbsp;Materialize, All rights reserved.<a
+                class="right"
+                target="_blank"
+                href="https://github.com/materializecss/materialize/blob/main/LICENSE"
+                >MIT License</a
+              >
             </div>
           </div>
         </div>
       </div>
     </footer>
-    
   </body>
 </html>

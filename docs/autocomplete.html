@@ -22,11 +22,18 @@
     <link rel="icon" href="images/favicon/favicon-32x32.png" sizes="32x32" />
     <!--  Android 5 Chrome Color-->
     <!--<meta name="theme-color" content="#EE6E73" />-->
-    <style>
-      @import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i");
-    </style>
+    <style>@import "https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i";</style>
     
     <!-- CSS-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.colors.min.css"
+    />
+    
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
@@ -39,8 +46,9 @@
       const theme = localStorage.getItem("theme");
       if (theme) document.documentElement.setAttribute("theme", theme);
     </script>
-    <script type="module" crossorigin src="/assets/main-a1677ca0.js"></script>
-    <link rel="stylesheet" href="/assets/main-606ec849.css">
+    <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/js/materialize.min.js"></script>
+    <script type="module" crossorigin src="/assets/main-Dk89YWCf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-TRM-5TAk.css">
   </head>
   <body>
     <header>
@@ -51,10 +59,19 @@
         <nav class="nav navbar">
           <div class="nav-wrapper primary">
             <a class="brand-logo">Autocomplete</a>
-            <a class="sidenav-trigger" href="#" data-target="nav-mobile"><i class="material-icons">menu</i></a>
-            <ul class="right">
+            <a class="sidenav-trigger" href="#" data-target="nav-mobile"
+              ><i class="material-icons">menu</i></a
+            >
+    
+            <ul style="margin-left: 300px" class="right">
               <li>
-                <a href="" onclick="paletteSelectorModal.showModal(); return false;">
+                <a
+                  href=""
+                  onclick="
+                    paletteSelectorModal.showModal();
+                    return false;
+                  "
+                >
                   <i class="material-icons">palette</i>
                 </a>
               </li>
@@ -64,12 +81,28 @@
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://github.com/materializecss/materialize" target="_blank" rel="noopener" title="Check out our GitHub">
-                  <img src="images/github.svg" alt="GitHub logo" style="height: 20px" />
+                <a
+                  class="ext-link"
+                  href="https://github.com/materializecss/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Check out our GitHub"
+                >
+                  <img
+                    src="images/github.svg"
+                    alt="GitHub logo"
+                    style="height: 20px"
+                  />
                 </a>
               </li>
               <li>
-                <a class="ext-link" href="https://opencollective.com/materialize" target="_blank" rel="noopener" title="Support us via OpenCollective">
+                <a
+                  class="ext-link"
+                  href="https://opencollective.com/materialize"
+                  target="_blank"
+                  rel="noopener"
+                  title="Support us via OpenCollective"
+                >
                   <img src="images/opencollective.svg" alt="Open Collective logo" />
                 </a>
               </li>
@@ -82,14 +115,25 @@
       <ul class="sidenav sidenav-fixed" id="nav-mobile">
         <li class="logo">
           <a class="brand-logo" id="logo-container" href="/">
-            <img id="front-page-logo" src="images/materialize.svg" alt="Materialize Web Logo" />
+            <img
+              id="front-page-logo"
+              src="images/materialize.svg"
+              alt="Materialize Web Logo"
+            />
             Materialize
           </a>
         </li>
     
         <li class="search">
           <div class="search-wrapper">
-            <input class="search-docs" id="search" type="search" placeholder="Search" autocomplete="off" autofocus /><i class="material-icons">search</i>
+            <input
+              class="search-docs"
+              id="search"
+              type="search"
+              placeholder="Search"
+              autocomplete="off"
+              autofocus
+            /><i class="material-icons">search</i>
           </div>
         </li>
     
@@ -130,10 +174,6 @@
         <a href="pulse.html">
         
         Pulse</a>
-      </li><li class="">
-        <a href="sass.html">
-        
-        Sass</a>
       </li><li class="">
         <a href="shadow.html">
         
@@ -335,50 +375,75 @@
         <a href="mobile.html">
         <span class="material-icons">mobile_friendly</span>
         Mobile</a>
-      </li> 
-    
-        <li class="version">
-          <a class="dropdown-trigger" href="#" data-target="version-dropdown">
-            <!-- svg -->
-            v2.2.2 (Latest)
-            <svg class="caret" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7 10l5 5 5-5z"></path>
-              <path d="M0 0h24v24H0z" fill="none"></path>
-            </svg>
-          </a>
-          <ul class="dropdown-content" id="version-dropdown">
-            <li><a href="/version/v2.2.2/">v2.2.2 (Latest)</a></li>
-            <li><a href="/version/v2.2.1/">v2.2.1</a></li>
-            <li><a href="/version/v2.1.1/">v2.1.1</a></li>
-            <li><a>2.1.0</a></li>
-            <li><a>2.0.4</a></li>
-            <li><a>2.0.3-alpha</a></li>
+      </li>  <li>
+          <ul class="collapsible collapsible-accordion">
+            <li class="">
+              <a class="collapsible-header waves-effect">
+              
+              Versions
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li class="">
+        <a href="/version/v2.3.X/">
+        
+        2.3.X</a>
+      </li><li class="">
+        <a href="/version/v2.2.X/">
+        
+        2.2.X</a>
+      </li>
+                </ul>
+              </div>
+            </li>
           </ul>
-        </li>
+        </li> 
       </ul>
     </header>
     
     <dialog id="paletteSelectorModal" class="modal">
       <div class="modal-header">
-        <h4>Color Scheme</h4>
+        <h4>Theme Color</h4>
       </div>
       <div class="modal-content">
         <div class="color-row">
           <input type="color" id="color-picker" value="#0000ff" />
           <label for="color-picker">Primary Color</label>
         </div>
-        <button id="downloadCss" type="button" class="btn tonal">Download css style</button>
+        <button id="downloadCss" type="button" class="btn tonal mt-3">
+          Download css style
+        </button>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn text waves-effect" onclick="paletteSelectorModal.close()">Close</button>
+        <button
+          type="button"
+          class="btn text waves-effect"
+          onclick="paletteSelectorModal.close()"
+        >
+          Close
+        </button>
       </div>
     </dialog>
     <main>
-      <section class="section primary-container m-2" style="border-radius: 24px" id="index-banner">
+      <section
+        class="section primary-container m-2"
+        style="border-radius: 24px"
+        id="index-banner"
+      >
         <div class="container row py-5">
           <div class="col s12 m8 offset-m1 xl7 offset-xl1 center-on-small-only">
-            <h1 class="header" style="font-size: 4.2rem; color: var(--md-sys-color-primary)">Autocomplete</h1>
-            <h4 class="light" style="line-height: 1.25; color: var(--md-sys-color-primary)">Materialize is a modern responsive CSS framework based on Material Design by Google.</h4>
+            <h1
+              class="header"
+              style="font-size: 4.2rem; color: var(--md-sys-color-primary)"
+            >
+              Autocomplete
+            </h1>
+            <h4
+              class="light"
+              style="line-height: 1.25; color: var(--md-sys-color-primary)"
+            >
+              Materialize is a modern responsive CSS framework based on Material Design by Google.
+            </h4>
           </div>
         </div>
       </section>
@@ -389,30 +454,50 @@
             <div id="introduction" class="section scrollspy">
               <div>
                 <p class="caption">
-                  Add an autocomplete dropdown below your input to suggest possible values in your form. You can populate the list of autocomplete options dynamically as well.
+                  Add an autocomplete dropdown below your input to suggest
+                  possible values in your form. You can populate the list of
+                  autocomplete options dynamically as well.
                 </p>
 
                 <div class="input-field outlined">
                   <i class="material-icons prefix">textsms</i>
-                  <input type="text" id="autocomplete-input" class="autocomplete" placeholder=" " />
+                  <input
+                    type="text"
+                    id="autocomplete-input"
+                    class="autocomplete"
+                    placeholder=" "
+                  />
                   <label for="autocomplete-input">Autocomplete</label>
                   <span class="supporting-text">Select a single item</span>
                 </div>
 
                 <div class="col s12">
-                  <p>You can initialize the Autocomplete with isMultiSelect for multiple selections</p>
+                  <p>
+                    You can initialize the Autocomplete with isMultiSelect for
+                    multiple selections
+                  </p>
                 </div>
 
                 <div class="input-field">
                   <i class="material-icons prefix">textsms</i>
-                  <input type="text" id="autocomplete-input-multi" class="autocomplete-multiple" placeholder=" " />
-                  <label for="autocomplete-input-multi">Multiple Autocomplete</label>
+                  <input
+                    type="text"
+                    id="autocomplete-input-multi"
+                    class="autocomplete-multiple"
+                    placeholder=" "
+                  />
+                  <label for="autocomplete-input-multi"
+                    >Multiple Autocomplete</label
+                  >
                 </div>
               </div>
 
               <!-- Update Info -->
               <div class="col s12">
-                <p class="red-text"><strong>ATTENTION:</strong> Data-Format has changed from version 1.X.X to 2.0.0! Please update option 'data'.</p>
+                <p class="red-text">
+                  <strong>ATTENTION:</strong> Data-Format has changed from
+                  version 1.X.X to 2.0.0! Please update option 'data'.
+                </p>
               </div>
 
               <pre style="padding-top: 0px">
@@ -438,35 +523,48 @@
 
             <div id="initialization" class="scrollspy section">
               <h3 class="header">Initialization</h3>
-              <p>The data is an array of option objects, which supports three different attributes:</p>
+              <p>
+                The data is an array of option objects, which supports three
+                different attributes:
+              </p>
 
               <ul class="collection">
                 <li class="collection-item">
                   <p style="margin: 0">
-                    <b>id</b>: This is the only mandatory attribute: it must be a primitive value that can be converted to string. If "text" is not provided, it will also be used
-                    as "option text" as well;
+                    <b>id</b>: This is the only mandatory attribute: it must be
+                    a primitive value that can be converted to string. If "text"
+                    is not provided, it will also be used as "option text" as
+                    well;
                   </p>
                 </li>
                 <li class="collection-item">
                   <p style="margin: 0">
-                    <b>text</b>: This optional attribute is used as "display value" for the current entry. When provided, it will also be taken into consideration by the standard
-                    search function.
+                    <b>text</b>: This optional attribute is used as "display
+                    value" for the current entry. When provided, it will also be
+                    taken into consideration by the standard search function.
                   </p>
                   <p style="margin: 0">
-                    If you trust your data or have properly sanitized your user input, you may use use HTML by setting the option
-                    <code class="language-javascript">allowUnsafeHTML: true</code>;
+                    If you trust your data or have properly sanitized your user
+                    input, you may use use HTML by setting the option
+                    <code class="language-javascript"
+                      >allowUnsafeHTML: true</code
+                    >;
                   </p>
                 </li>
                 <li class="collection-item">
                   <p style="margin: 0">
-                    <b>image</b>: This optional attribute is used to provide a valid image URL to the current option. This attribute is ignored by the standard search function.
+                    <b>image</b>: This optional attribute is used to provide a
+                    valid image URL to the current option. This attribute is
+                    ignored by the standard search function.
                   </p>
                 </li>
               </ul>
 
               <p>
-                You may also provide additional attributes to an option object but they will not be taken into consideration by the standard search function. If you want to use
-                them for option filtering, you must specify a custom function in "<b>onSearch</b>" option.
+                You may also provide additional attributes to an option object
+                but they will not be taken into consideration by the standard
+                search function. If you want to use them for option filtering,
+                you must specify a custom function in "<b>onSearch</b>" option.
               </p>
               <pre style="padding-top: 0px">
             <span class="copyMessage">Copied!</span>
@@ -546,62 +644,86 @@
                     <td>Array</td>
                     <td>[]</td>
                     <td>
-                      Array with Data-Objects defining autocomplete options with optional icon (image). The Property <u>id</u> is required which can be string or integer. It is
-                      also possible to use the properties <u>text</u> and <u>image</u>.
+                      Array with Data-Objects defining autocomplete options with
+                      optional icon (image). The Property <u>id</u> is required
+                      which can be string or integer. It is also possible to use
+                      the properties <u>text</u> and <u>image</u>.
                     </td>
                   </tr>
                   <tr>
                     <td>isMultiSelect</td>
                     <td>boolean</td>
                     <td>false</td>
-                    <td>Flag which can be set if multiple values can be selected. The Result will be an Array.</td>
+                    <td>
+                      Flag which can be set if multiple values can be selected.
+                      The Result will be an Array.
+                    </td>
                   </tr>
                   <tr>
                     <td>maxDropDownHeight</td>
                     <td>string</td>
                     <td>'300px'</td>
-                    <td>The height of the Menu which can be set via css-property.</td>
+                    <td>
+                      The height of the Menu which can be set via css-property.
+                    </td>
                   </tr>
                   <tr>
                     <td>onAutocomplete</td>
                     <td>Function</td>
                     <td>null</td>
-                    <td>Callback for when autocompleted. After a Selection was made this Function is called. This is also called when a default value is set.</td>
+                    <td>
+                      Callback for when autocompleted. After a Selection was
+                      made this Function is called. This is also called when a
+                      default value is set.
+                    </td>
                   </tr>
                   <tr>
                     <td>onSearch</td>
                     <td>Function(text, el)</td>
                     <td>&nbsp;</td>
                     <td>
-                      Function is called when the input text is altered and data can also be loaded asynchronously. If the results are collected the items in the list can be
-                      updated via the function setMenuItems(collectedItems).
+                      Function is called when the input text is altered and data
+                      can also be loaded asynchronously. If the results are
+                      collected the items in the list can be updated via the
+                      function setMenuItems(collectedItems).
                     </td>
                   </tr>
                   <tr>
                     <td>minLength</td>
                     <td>Number</td>
                     <td>1</td>
-                    <td>Minimum number of characters before autocomplete starts. When set to 0, the Options are shown on click or focus.</td>
+                    <td>
+                      Minimum number of characters before autocomplete starts.
+                      When set to 0, the Options are shown on click or focus.
+                    </td>
                   </tr>
                   <tr>
                     <td>dropdownOptions</td>
                     <td>Object</td>
                     <td>{}</td>
-                    <td>Pass options object for the dropdown initialization.</td>
+                    <td>
+                      Pass options object for the dropdown initialization.
+                    </td>
                   </tr>
                   <tr>
                     <td>allowUnsafeHTML</td>
                     <td>Boolean</td>
                     <td>false</td>
-                    <td>If true will render the key from each item directly as HTML. User input MUST be properly sanitized first.</td>
+                    <td>
+                      If true will render the key from each item directly as
+                      HTML. User input MUST be properly sanitized first.
+                    </td>
                   </tr>
                 </tbody>
               </table>
 
               <h5 class="method-header">onSearch</h5>
               <p>
-                This is the default Search Function. You can write your own search function by passing in a function with the same parameters. You can load asynchronously data in
-                this function or filter an existing list or dictionary. When the data is loaded you can use setMenuItems() to update the content of the Menu.
+                This is the default Search Function. You can write your own
+                search function by passing in a function with the same
+                parameters. You can load asynchronously data in this function or
+                filter an existing list or dictionary. When the data is loaded
+                you can use setMenuItems() to update the content of the Menu.
               </p>
               <pre style="padding-top: 0px">
             <span class="copyMessage">Copied!</span>
@@ -610,7 +732,7 @@
 onSearch: (text, autocomplete) => {
   const normSearch = text.toLocaleLowerCase();
   autocomplete.setMenuItems(
-    autocomplete.options.data.filter((option) => 
+    autocomplete.options.data.filter((option) =>
       option.id.toString().toLocaleLowerCase().includes(normSearch)
         || option.text?.toLocaleLowerCase().includes(normSearch)
     )
@@ -618,13 +740,19 @@ onSearch: (text, autocomplete) => {
 }
 </code>
           </pre>
-              <p>To disable sorting and use the values as they appear in the data object, use a falsy value.</p>
+              <p>
+                To disable sorting and use the values as they appear in the data
+                object, use a falsy value.
+              </p>
             </div>
 
             <div id="methods" class="scrollspy section">
               <h3 class="header">Methods</h3>
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre style="padding-top: 0px">
               <span class="copyMessage">Copied!</span>
               <i class="material-icons copyButton">content_copy</i>
@@ -714,7 +842,9 @@ instance.destroy();
                   <tr>
                     <td>dropdown</td>
                     <td>Dropdown</td>
-                    <td>Instance of the dropdown plugin for this autocomplete.</td>
+                    <td>
+                      Instance of the dropdown plugin for this autocomplete.
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -754,33 +884,58 @@ instance.destroy();
               <div class="s12 m6 l4">
                 <h5>Help Materialize Grow</h5>
                 <p>
-                  We hope you have enjoyed using <a href="https://materializeweb.com">Materialize</a> and if you feel like it has helped you out and want to support the team you can
-                  help us by opening issues or contributing on GitHub.
+                  We hope you have enjoyed using MaterializeWeb and if you feel like
+                  it has helped you out and want to support the team you can help us
+                  by opening issues or contributing on GitHub.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" target="_blank" href="https://github.com/materializecss/materialize">Contribute</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  target="_blank"
+                  href="https://github.com/materializecss/materialize"
+                  >Build with us</a
+                >
               </div>
     
               <div class="s12 m6 l4">
                 <h5>Join the Discussion</h5>
                 <p>
-                  We have a Gitter chat room set up where you can talk directly with us. Come in and discuss new features, future goals, general problems or questions, or anything else
-                  you can think of.
+                  We have a Gitter chat room set up where you can talk directly with
+                  us. Come in and discuss new features, future goals, general
+                  problems or questions, or anything else you can think of.
                 </p>
-                <a tabindex="0" class="btn tonal btn-small waves-effect waves-light" href="https://gitter.im/materializecss/materialize" target="_blank">Chat</a>
+                <a
+                  tabindex="0"
+                  class="btn text btn-small waves-effect waves-light"
+                  href="https://gitter.im/materializecss/materialize"
+                  target="_blank"
+                  >Chat with us</a
+                >
               </div>
     
               <div class="s12 m6 l4" style="overflow: hidden">
                 <h5>Star us</h5>
                 <div>
-                  <a href="https://github.com/materializecss/materialize" target="_blank">
-                    <img style="width: 42%" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/materializecss/materialize" />
+                  <a
+                    href="https://github.com/materializecss/materialize"
+                    target="_blank"
+                  >
+                    <img
+                      style="width: 42%"
+                      alt="GitHub Repo stars"
+                      src="https://img.shields.io/github/stars/materializecss/materialize"
+                    />
                   </a>
                 </div>
     
                 <!-- Ad Placements -->
                 <div style="width: 100%; background-color: #f883">
                   <div style="height: 90px; width: 100%">
-                    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378" crossorigin="anonymous"></script>
+                    <script
+                      async
+                      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9412332535613378"
+                      crossorigin="anonymous"
+                    ></script>
                     <ins
                       class="adsbygoogle"
                       style="display: block"
@@ -803,12 +958,16 @@ instance.destroy();
               <script>
                 document.write(new Date().getFullYear());
               </script>
-              &nbsp;Materialize, All rights reserved.<a class="right" target="_blank" href="https://github.com/materializecss/materialize/blob/main/LICENSE">MIT License</a>
+              &nbsp;Materialize, All rights reserved.<a
+                class="right"
+                target="_blank"
+                href="https://github.com/materializecss/materialize/blob/main/LICENSE"
+                >MIT License</a
+              >
             </div>
           </div>
         </div>
       </div>
     </footer>
-    
   </body>
 </html>

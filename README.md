@@ -44,9 +44,7 @@ The versions are managed in docs/version/ to keep different versions. The workfl
 This has to be done after release process of the core repo and releasing on npm
 
 - Pull newest package in [packages/materialize](<>) (later pull version by tag)
-- Update version string in **src/public/info**, **src/getting-started.html**, **partials/navbar.html**
-- Run docs locally and check manually with `pnpm dev` & `pnpm build`
-- run `node release.js` to create new version
-- goto docs folder and run locally via `npx http-server -c-1 -p 8080` and test in browser
+- Update version string in **src/public/info**, **src/getting-started.html** and config
+- Run docs locally and check manually with `npm run dev` & `npm run build`
 - Make PR into main
 - Spread news via social media channels
