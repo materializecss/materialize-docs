@@ -12,8 +12,10 @@
           <div class="s12 m8 offset-m1 xl7 offset-xl1">
             <div class="section">
               <p>
-                Materialize supports themeing. Most commonly there is a light and a dark mode theme. You also can customize your own individual theme too. Here is an example for an
-                easy theme-switch.
+                Materialize supports themeing. Most commonly there is a light
+                and a dark mode theme. You also can customize your own
+                individual theme too. Here is an example for an easy
+                theme-switch.
               </p>
             </div>
             <div class="section scrollspy" id="reading-theme">
@@ -23,8 +25,10 @@
                 <code>&lt;/head></code> tag.
               </p>
               <p>
-                It has to be loaded as soon as possible (therefore put it as first script) to avoid flickering of the page. It is also recommended to put this code directly into
-                into the HTML code to load faster (no additional requests).
+                It has to be loaded as soon as possible (therefore put it as
+                first script) to avoid flickering of the page. It is also
+                recommended to put this code directly into into the HTML code to
+                load faster (no additional requests).
               </p>
               <pre><code class="language-javascript">
 <xmp>
@@ -45,14 +49,20 @@
 </xmp>
 </code></pre>
 
-              <p>This Script loads the users settings from the local storage and sets a parameter which can be then used to set variables in the CSS.</p>
+              <p>
+                This Script loads the users settings from the local storage and
+                sets a parameter which can be then used to set variables in the
+                CSS.
+              </p>
             </div>
             <div class="section scrollspy" id="changing-theme">
               <h2>Changing Theme Setting</h2>
               <p>The Theme can be switched instantly via click of a button.</p>
               <p>
-                The following example binds a Theme-Switching Function to an HTML-Element, which has a class of `btn-switch-theme`. To test this, you can click on the moon or the
-                sun icon at this page in the top-right corenr to see it in action!
+                The following example binds a Theme-Switching Function to an
+                HTML-Element, which has a class of `btn-switch-theme`. To test
+                this, you can click on the moon or the sun icon at this page in
+                the top-right corenr to see it in action!
               </p>
               <pre><code class="language-javascript">  // Change Theme Setting with a Switch
   function getTheme() {
@@ -92,12 +102,16 @@
             <div class="section scrollspy" id="creating-theme">
               <h2>Creating a Theme</h2>
               <p>
-                To create or overwrite a theme, you have to set the variables of the Theme. This variables can be defined in a seperate CSS-File and included before the
-                Materialize-CSS File inside of the
+                To create or overwrite a theme, you have to set the variables of
+                the Theme. This variables can be defined in a seperate CSS-File
+                and included before the Materialize-CSS File inside of the
                 <code class="language-html"><strong>head</strong></code>
                 tags.
               </p>
-              <p class="error-text">Deprecated in 2.1.0! Use the Material M3 Variables instead to create a custom Theme!</p>
+              <p class="error-text">
+                Deprecated in 2.1.0! Use the Material M3 Variables instead to
+                create a custom Theme!
+              </p>
               <p>Here is an example of the standard Dark-Theme:</p>
               <pre><code class="language-css">
 :root[theme='dark'] {
@@ -151,6 +165,6 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

@@ -2,17 +2,19 @@ import { globSync } from "glob";
 import path, { resolve } from "path";
 import handlebars from "vite-plugin-handlebars";
 import { fileURLToPath } from "node:url";
-import { config } from "./config.materialize";
+import { config } from "./src/config.materialize.js";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 let currentRoute = "";
 
 function getMenuItem(item) {
-  // Has kids?
   if (item.items) {
-    // active kids?
     const kidsIds = item.items.map((el) => el.id);
     const kidsPages = config.pages.filter((page) => kidsIds.includes(page.id));
-    const hasActiveKid = kidsPages.some((kid) => currentRoute === "/" + kid.url);
+    const hasActiveKid = kidsPages.some(
+      (kid) => currentRoute === "/" + kid.url,
+    );
 
     const activeClass = hasActiveKid ? "active" : "";
     return `<li>
@@ -32,14 +34,12 @@ function getMenuItem(item) {
     </li>`;
   }
 
-  // Merge
   let page = {};
   if (item.id) {
-    page = config.pages.find((page) => page.id === item.id);
+    page = config.pages.find((p) => p.id === item.id) || {};
   }
   const merged = { ...page, ...item };
 
-  // active
   const isActive = currentRoute === "/" + merged.url;
   const activeClass = isActive ? "active" : "";
   return `<li class="${activeClass}">
@@ -51,13 +51,7 @@ function getMenuItem(item) {
 
 export default {
   root: "./src",
-  //base: "./",
-  resolve: {
-    alias: {
-      "@materializecss/materialize/sass": path.resolve(__dirname, "./packages/materialize/sass/"),
-      "@materializecss/materialize": path.resolve(__dirname, "./packages/materialize/src/"),
-    },
-  },
+  appType: "mpa",
   plugins: [
     handlebars({
       context(pagePath) {
@@ -65,31 +59,26 @@ export default {
         const searchUrl = pagePath.substring(1);
         const index = config.pages.find((page) => page.id === "index");
         const page = config.pages.find((page) => page.url === searchUrl);
-        // Use default Values if they are not set
-        if (page && !page.description) page.description = index.description;
+
+        if (page && !page.description && index) {
+          page.description = index.description;
+        }
         return { page, config };
       },
       helpers: {
         getmenu: (item) => getMenuItem(item),
       },
-      partialDirectory: resolve(__dirname, "partials"),
+      partialDirectory: resolve(__dirname, "src/partials"),
     }),
   ],
   build: {
-    outDir: "./../build", // ====> relative to root Dir
+    outDir: "./../build",
     rollupOptions: {
-      //this is needed for "vite publish" to include all html files, not only the index.
       input: Object.fromEntries(
-        globSync("src/*.html").map((file) => {
-          return [
-            // This remove the file extension from each
-            // file, so e.g. nested/foo.js becomes nested/foo
-            file.slice(0, file.length - path.extname(file).length),
-            // This expands the relative paths to absolute paths, so e.g.
-            // src/nested/foo becomes /project/src/nested/foo.js
-            fileURLToPath(new URL(file, import.meta.url)),
-          ];
-        })
+        globSync("src/*.html").map((file) => [
+          file.slice(4, file.length - path.extname(file).length),
+          resolve(__dirname, file),
+        ]),
       ),
     },
   },

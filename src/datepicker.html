@@ -12,7 +12,12 @@
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
             <div id="date-picker" class="section scrollspy">
               <div class="input-field">
-                <input id="birthdate" type="text" class="datepicker" placeholder=" " />
+                <input
+                  id="birthdate"
+                  type="text"
+                  class="datepicker"
+                  placeholder=" "
+                />
                 <label for="birthdate">Birthdate</label>
               </div>
 
@@ -44,19 +49,28 @@
                       <td>autoClose</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td><span class="red-text">DEPRECATED</span> Automatically close picker when date is selected.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Automatically
+                        close picker when date is selected.
+                      </td>
                     </tr>
                     <tr>
                       <td>format</td>
                       <td>String || Function</td>
                       <td>'mmm dd, yyyy'</td>
-                      <td>The date output format for the input field value or a function taking the date and outputting the formatted date string.</td>
+                      <td>
+                        The date output format for the input field value or a
+                        function taking the date and outputting the formatted
+                        date string.
+                      </td>
                     </tr>
                     <tr>
                       <td>parse</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td>Used to create date object from current input string.</td>
+                      <td>
+                        Used to create date object from current input string.
+                      </td>
                     </tr>
                     <tr>
                       <td>defaultDate</td>
@@ -104,7 +118,10 @@
                       <td>yearRange</td>
                       <td>Number || Array</td>
                       <td>10</td>
-                      <td>Number of years either side, or array of upper/lower range.</td>
+                      <td>
+                        Number of years either side, or array of upper/lower
+                        range.
+                      </td>
                     </tr>
                     <tr>
                       <td>yearRangeReverse</td>
@@ -128,13 +145,20 @@
                       <td>showDaysInNextAndPreviousMonths</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td>Render days of the calendar grid that fall in the next or previous month.</td>
+                      <td>
+                        Render days of the calendar grid that fall in the next
+                        or previous month.
+                      </td>
                     </tr>
                     <tr>
                       <td>container</td>
                       <td>Element || String</td>
                       <td>null</td>
-                      <td>Specify a DOM element OR selector for a DOM element to render the calendar in, by default it will be placed before the input.</td>
+                      <td>
+                        Specify a DOM element OR selector for a DOM element to
+                        render the calendar in, by default it will be placed
+                        before the input.
+                      </td>
                     </tr>
                     <tr>
                       <td>showClearBtn</td>
@@ -152,25 +176,37 @@
                       <td>events</td>
                       <td>Array</td>
                       <td>[]</td>
-                      <td>An array of string returned by `Date.toDateString()`, indicating there are events in the specified days.</td>
+                      <td>
+                        An array of string returned by `Date.toDateString()`,
+                        indicating there are events in the specified days.
+                      </td>
                     </tr>
                     <tr>
                       <td>onSelect</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td>Callback function when date is selected, first parameter is the newly selected date.</td>
+                      <td>
+                        Callback function when date is selected, first parameter
+                        is the newly selected date.
+                      </td>
                     </tr>
                     <tr>
                       <td>onOpen</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function when Datepicker is opened.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function when Datepicker is opened.
+                      </td>
                     </tr>
                     <tr>
                       <td>onClose</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function when Datepicker is closed.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function when Datepicker is closed.
+                      </td>
                     </tr>
                     <tr>
                       <td>isDateRange</td>
@@ -182,13 +218,17 @@
                       <td>dateRangeEndEl</td>
                       <td>Selector</td>
                       <td>null</td>
-                      <td>(optional) selector for defined end date HTML element.</td>
+                      <td>
+                        (optional) selector for defined end date HTML element.
+                      </td>
                     </tr>
                     <tr>
                       <td>openByDefault</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td>Condition show the datepicker in open state by default.</td>
+                      <td>
+                        Condition show the datepicker in open state by default.
+                      </td>
                     </tr>
                     <tr>
                       <td>onInputInteraction</td>
@@ -202,7 +242,9 @@
 
               <div class="section">
                 <h5>Date format options</h5>
-                <p>Use these in the format option to customize your date string.</p>
+                <p>
+                  Use these in the format option to customize your date string.
+                </p>
                 <table class="striped">
                   <thead>
                     <tr>
@@ -225,12 +267,16 @@
                     </tr>
                     <tr>
                       <td>ddd</td>
-                      <td>Day of the week in short form set by the i18n option.</td>
+                      <td>
+                        Day of the week in short form set by the i18n option.
+                      </td>
                       <td>Sun-Sat</td>
                     </tr>
                     <tr>
                       <td>dddd</td>
-                      <td>Day of the week in full form set by the i18n option.</td>
+                      <td>
+                        Day of the week in full form set by the i18n option.
+                      </td>
                       <td>Sunday-Saturday</td>
                     </tr>
                     <tr>
@@ -245,12 +291,16 @@
                     </tr>
                     <tr>
                       <td>mmm</td>
-                      <td>Month of the year in short form set by the i18n option.</td>
+                      <td>
+                        Month of the year in short form set by the i18n option.
+                      </td>
                       <td>Jan-Dec</td>
                     </tr>
                     <tr>
                       <td>mmmm</td>
-                      <td>Month of the year in full form set by the i18n option.</td>
+                      <td>
+                        Month of the year in full form set by the i18n option.
+                      </td>
                       <td>January-December</td>
                     </tr>
                     <tr>
@@ -317,8 +367,7 @@
   'November',
   'December'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -339,8 +388,7 @@
   'Nov',
   'Dec'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -356,8 +404,7 @@
   'Friday',
   'Saturday'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -373,8 +420,7 @@
   'Fri',
   'Sat'
 ]
-                  </pre
-                        >
+                  </pre>
                       </td>
                     </tr>
                     <tr>
@@ -400,7 +446,9 @@
                     <tr>
                       <td>el</td>
                       <td>Element</td>
-                      <td>The input element the plugin was initialized with.</td>
+                      <td>
+                        The input element the plugin was initialized with.
+                      </td>
                     </tr>
                     <tr>
                       <td>options</td>
@@ -425,7 +473,10 @@
                 <h5>Methods</h5>
 
                 <blockquote>
-                  <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                  <p>
+                    All the methods are called on the plugin instance. You can
+                    get the plugin instance like this:
+                  </p>
                   <pre><code class="language-javascript col s12">const instance = M.Datepicker.getInstance(elem);</code></pre>
                 </blockquote>
 
@@ -472,6 +523,6 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

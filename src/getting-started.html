@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     {{> head }}
@@ -13,87 +13,118 @@
         <div class="row">
           <div class="section col s12 m8 offset-m1 xl7 offset-xl1">
             <div id="download" class="section scrollspy">
+              <h3 class="header">Use</h3>
+
               <div class="row">
                 <div class="col s12">
-                  <h3 class="header">Download</h3>
-                  <p class="caption">
-                    Materialize comes in two different forms. You can select which version you want depending on your preference and expertise. To start using Materialize, all you
-                    have to do is download one of the options below.
-                  </p>
+                  <div class="card p-3 mt-3">
+                    <small>Install with Node Package Manager</small>
+                    <h5>Via NPM</h5>
+                    <p>
+                      This requires
+                      <a href="https://nodejs.org" target="_blank">NodeJs</a>
+                      and
+                      <a href="https://www.npmjs.com" target="_blank">npm</a> on
+                      your device. Enter the following Command in your terminal
+                      to install the latest release. The package contains all
+                      the source files and can be extended. Recommended when you
+                      want to build custom visualizations and use it as
+                      framework in backend or frontend.
+                    </p>
+                    <pre><code tabindex="0" class="language-bash">npm install @materializecss/materialize</code></pre>
+                  </div>
                 </div>
-                <div class="col s12 m6">
-                  <h5>Materialize</h5>
-                  <p>
-                    This is the standard version that comes with both the minified and unminified CSS and JavaScript files. This option requires little to no setup. Use this if you
-                    are unfamiliar with Sass.
-                  </p>
-                  <a
-                    tabindex="0"
-                    id="download-source"
-                    class="btn filled waves-effect waves-light icon-right"
-                    href="https://github.com/materializecss/materialize/releases/download/v2.2.2/materialize-v2.2.2.zip"
-                  >
-                    Download<i class="material-icons">file_download</i>
-                  </a>
-                </div>
-                <div class="col s12 m6">
-                  <h5>Sass</h5>
-                  <p>
-                    This version contains the source SCSS files. By choosing this version you have more control over which components to include. You will need a Sass compiler if
-                    you choose this option.
-                  </p>
-                  <a
-                    tabindex="0"
-                    id="download-sass"
-                    class="btn outlined waves-effect waves-light icon-right"
-                    href="https://github.com/materializecss/materialize/releases/download/v2.2.2/materialize-src-v2.2.2.zip"
-                  >
-                    Download with Source<i class="material-icons right">file_download</i>
-                  </a>
-                </div>
-              </div>
 
-              <div class="is-closed" id="download-thanks">
-                <div class="card p-3 mt-3">
-                  <p class="m-0 primary-text"><b>Support our work</b></p>
-                  <p class="caption">
-                    Thank you for downloading. We hope you find Materialize useful in your next project. We would appreciate if you help us spread the word about Materialize by
-                    giving us a star or support our work.
-                  </p>
-                  <div class="row">
-                    <a href="https://github.com/materializecss/materialize" target="_blank">
-                      <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/materializecss/materialize" />
-                    </a>
-                    <a href="https://opencollective.com/materialize" target="_blank" class="btn tonal z-depth-0">OpenCollective</a>
+                <div class="col s12">
+                  <div class="card p-3 mt-3">
+                    <small>Use via Content Delivery Network</small>
+                    <h5>Via CDN</h5>
+                    <p>
+                      Integrate Materialize directly in your website with the
+                      CDN. You can find all the versions of Materialize Contents
+                      at
+                      <a
+                        href="https://www.jsdelivr.com/package/npm/@materializecss/materialize"
+                        >jsDelivr</a
+                      >. Recommended when you don't have a package manager or
+                      for quick experiments.
+                    </p>
+                    <pre style="padding-top: 0px">
+<span class="copyMessage">Copied!</span>
+<i class="material-icons copyButton">content_copy</i>
+<code class="language-html copiedText"><xmp><!-- CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.min.css">
+<!-- Colors -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/css/materialize.colors.min.css">
+
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.4.0/dist/js/materialize.min.js"></script>
+</xmp></code></pre>
                   </div>
                 </div>
               </div>
+            </div>
 
-              <div class="row">
-                <div class="col s12">
-                  <h5>CDN</h5>
-                  <p>
-                    You can find all the versions of the CDN at
-                    <a href="https://www.jsdelivr.com/package/npm/@materializecss/materialize">jsDelivr</a>.
-                  </p>
-                  <pre style="padding-top: 0px">
-<span class="copyMessage">Copied!</span>
-<i class="material-icons copyButton">content_copy</i>
-<code class="language-html copiedText"><xmp><!-- Compiled and minified CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.2.2/dist/css/materialize.min.css">
-<!-- Compiled and minified JavaScript -->
-<script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.2.2/dist/js/materialize.min.js"></script>
-</xmp></code></pre>
-                </div>
-                <div class="col s12">
-                  <h5>NPM</h5>
-                  <p>You can also get the latest release using NPM. This release contains source files as well as the compiled CSS and JavaScript files.</p>
-                  <pre><code class="language-bash">npm install @materializecss/materialize</code></pre>
-                </div>
-                <div class="col s12">
-                  <h5>Yarn</h5>
-                  <p>Or you can get the latest release using yarn as your favorite package manager.</p>
-                  <pre><code class="language-bash">yarn add @materializecss/materialize</code></pre>
+            <div class="row">
+              <div class="col s12">
+                <h3 class="header">Download</h3>
+                <p class="caption">
+                  Materialize comes in two different forms. You can select which
+                  version you want depending on your preference and expertise.
+                  To start using Materialize, all you have to do is download one
+                  of the options below.
+                </p>
+                <p>
+                  This is the standard version that comes with both the minified
+                  and unminified CSS and JavaScript files. This option requires
+                  little to no setup. Use this if you are unfamiliar with Sass.
+                </p>
+              </div>
+              <a
+                tabindex="0"
+                id="download-source"
+                class="btn tonal waves-effect waves-light icon-right"
+                href="https://github.com/materializecss/materialize/releases/download/v2.4.0/materialize-v2.4.0.zip"
+              >
+                Download<i class="material-icons">file_download</i>
+              </a>
+              <a
+                tabindex="0"
+                id="download-sass"
+                class="btn outlined waves-effect waves-light icon-right"
+                href="https://github.com/materializecss/materialize/releases/download/v2.4.0/materialize-src-v2.4.0.zip"
+              >
+                Download with Source<i class="material-icons right"
+                  >file_download</i
+                >
+              </a>
+            </div>
+
+            <div class="is-closed" id="download-thanks">
+              <div class="card p-3 mt-3">
+                <p class="m-0 primary-text"><b>Support our work</b></p>
+                <p class="caption">
+                  Thank you for downloading. We hope you find Materialize useful
+                  in your next project. We would appreciate if you help us
+                  spread the word about Materialize by giving us a star or
+                  support our work.
+                </p>
+                <div class="row">
+                  <a
+                    href="https://github.com/materializecss/materialize"
+                    target="_blank"
+                  >
+                    <img
+                      alt="GitHub Repo stars"
+                      src="https://img.shields.io/github/stars/materializecss/materialize"
+                    />
+                  </a>
+                  <a
+                    href="https://opencollective.com/materialize"
+                    target="_blank"
+                    class="btn tonal z-depth-0"
+                    >OpenCollective</a
+                  >
                 </div>
               </div>
             </div>
@@ -102,11 +133,17 @@
               <div class="col s12">
                 <h3 class="header">Setup</h3>
                 <h5>Project Structure</h5>
-                <p>After downloading, extract the files into the directory where your website is located. Your directory will look something like this.</p>
+                <p>
+                  After downloading, extract the files into the directory where
+                  your website is located. Your directory will look something
+                  like this.
+                </p>
                 <p>
                   You'll notice that there are two sets of the files. The
-                  <code class="language-html">min</code> means that the file is "compressed" to reduce load times. These minified files are usually used in production while it is
-                  better to use the unminified files during development.
+                  <code class="language-html">min</code> means that the file is
+                  "compressed" to reduce load times. These minified files are
+                  usually used in production while it is better to use the
+                  unminified files during development.
                 </p>
 
                 <pre><code class="language-html directory-markup">MyWebsite/
@@ -125,8 +162,10 @@
               <div class="col s12">
                 <h5>HTML Setup</h5>
                 <p>
-                  Next you just have to make sure you link the files properly in your webpage. Generally it is wise to import javascript files at the end of the body to reduce page
-                  load time. Follow the example below on how to import Materialize into your webpage.
+                  Next you just have to make sure you link the files properly in
+                  your webpage. Generally it is wise to import javascript files
+                  at the end of the body to reduce page load time. Follow the
+                  example below on how to import Materialize into your webpage.
                 </p>
                 <pre style="padding-top: 0px">
 <span class="copyMessage">Copied!</span>
@@ -150,27 +189,45 @@
               </div>
             </div>
 
-            <!-- Templates -->
+            <!-- Examples -->
             <div id="templates" class="scrollspy">
               <div class="row">
                 <div class="col s12">
-                  <h3 class="header">Templates</h3>
+                  <h3 class="header">Examples</h3>
                   <p class="caption">
-                    We have created some starter templates so you can easily start designing your website with minimal setup up time. Browse through our collection and download
-                    your best fit.
+                    We have created some starter templates so you can easily
+                    start designing your website with minimal setup up time.
+                    Browse through our collection and download your best fit.
                   </p>
                 </div>
 
                 <div class="col s12 m6">
                   <h5>Starter Template</h5>
                   <a href="templates/starter-template/preview.html">
-                    <img class="z-depth-1" style="width: 100%" src="images/starter-template.gif" />
+                    <img
+                      class="z-depth-1"
+                      style="width: 100%"
+                      src="images/starter-template.gif"
+                    />
                   </a>
-                  <p>This is the simplest starter page with a Header, Call-to-Action, and Icon Features.</p>
-                  <a tabindex="0" class="btn filled waves-effect waves-light icon-right" style="margin-top: 8px" href="templates/starter-template/preview.html">
+                  <p>
+                    This is the simplest starter page with a Header,
+                    Call-to-Action, and Icon Features.
+                  </p>
+                  <a
+                    tabindex="0"
+                    class="btn tonal waves-effect waves-light icon-right"
+                    style="margin-top: 8px"
+                    href="templates/starter-template/preview.html"
+                  >
                     Demo <i class="material-icons">search</i>
                   </a>
-                  <a tabindex="0" class="btn outlined waves-effect waves-light icon-right" style="margin-top: 8px" href="templates/starter-template.zip">
+                  <a
+                    tabindex="0"
+                    class="btn outlined waves-effect waves-light icon-right"
+                    style="margin-top: 8px"
+                    href="templates/starter-template.zip"
+                  >
                     Download<i class="material-icons">file_download</i>
                   </a>
                 </div>
@@ -178,44 +235,33 @@
                 <div class="col s12 m6">
                   <h5>Parallax Template</h5>
                   <a href="templates/parallax-template/preview.html">
-                    <img class="z-depth-1" style="width: 100%" src="images/parallax-template.jpg" />
+                    <img
+                      class="z-depth-1"
+                      style="width: 100%"
+                      src="images/parallax-template.jpg"
+                    />
                   </a>
-                  <p>This is the simplest starter page with a Header, Call-to-Action, and Icon Features.</p>
-                  <a tabindex="0" class="btn filled waves-effect waves-light icon-right" style="margin-top: 8px" href="templates/parallax-template/preview.html">
+                  <p>
+                    This is the simplest starter page with a Header,
+                    Call-to-Action, and Icon Features.
+                  </p>
+                  <a
+                    tabindex="0"
+                    class="btn tonal waves-effect waves-light icon-right"
+                    style="margin-top: 8px"
+                    href="templates/parallax-template/preview.html"
+                  >
                     Demo<i class="material-icons">search</i>
                   </a>
-                  <a tabindex="0" class="btn outlined waves-effect waves-light icon-right" style="margin-top: 8px" href="templates/parallax-template.zip">
+                  <a
+                    tabindex="0"
+                    class="btn outlined waves-effect waves-light icon-right"
+                    style="margin-top: 8px"
+                    href="templates/parallax-template.zip"
+                  >
                     Download<i class="material-icons">file_download</i>
                   </a>
                 </div>
-              </div>
-            </div>
-
-            <div id="sass" class="row scrollspy">
-              <div class="col s12">
-                <h3 class="header">Sass Setup</h3>
-                <p class="caption">This section is only relevant if you chose to download the Sass version of Materialize.</p>
-                <h5>Compiling Sass</h5>
-                <p>
-                  Instead of having a css folder, you will find that the download instead contains many .scss files which contain the styles of individual components.
-                  Unfortunately, the browser cannot interpret Sass, so you must have your Sass compiler compile the scss/materialize.scss into a regular CSS file. At this point you
-                  can link this newly outputted file in your HTML page.
-                </p>
-                <pre><code class="language-html directory-markup">
-<xmp>MyWebsite/
-|--css/
-|  |--materialize.css <-- compiled from scss/materialize.scss
-|
-|--js/
-|  |--materialize.js
-|
-|--scss/
-|  |--materialize.scss
-|  |--components/
-|
-|--index.html
-</xmp>
-</code></pre>
               </div>
             </div>
           </div>
@@ -226,8 +272,7 @@
                 <ul class="table-of-contents">
                   <li><a href="#download">Download</a></li>
                   <li><a href="#setup">Setup</a></li>
-                  <li><a href="#templates">Templates</a></li>
-                  <li><a href="#sass">Sass</a></li>
+                  <li><a href="#templates">Examples</a></li>
                 </ul>
               </div>
             </div>
@@ -236,13 +281,17 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
     <script>
-      document.querySelectorAll("#download-source, #download-sass").forEach((a) => {
-        a.addEventListener("click", (e) => {
-          document.querySelector("#download-thanks").classList.remove("is-closed");
+      document
+        .querySelectorAll("#download-source, #download-sass")
+        .forEach((a) => {
+          a.addEventListener("click", (e) => {
+            document
+              .querySelector("#download-thanks")
+              .classList.remove("is-closed");
+          });
         });
-      });
     </script>
   </body>
 </html>
