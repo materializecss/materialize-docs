@@ -10,17 +10,32 @@
       <div class="container">
         <div class="row">
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
-            <p class="caption">Media components include things that have to do with large media objects like Images, Video, Audio, etc.</p>
+            <p class="caption">
+              Media components include things that have to do with large media
+              objects like Images, Video, Audio, etc.
+            </p>
 
             <div id="materialbox" class="scrollspy section">
               <h3 class="header">Material Box</h3>
               <p class="caption">
-                Material box is a material design implementation of the Lightbox plugin. When a user clicks on an image that can be enlarged, Material box centers the image and
-                enlarges it in a smooth, non-jarring manner. To dismiss the image, the user can either click on the image again, scroll away, or press the ESC key.
+                Material box is a material design implementation of the Lightbox
+                plugin. When a user clicks on an image that can be enlarged,
+                Material box centers the image and enlarges it in a smooth,
+                non-jarring manner. To dismiss the image, the user can either
+                click on the image again, scroll away, or press the ESC key.
               </p>
-              <img class="materialboxed responsive-img" width="650" alt="Material Box sample image" src="images/sample-1.jpg" />
+              <img
+                class="materialboxed responsive-img"
+                width="650"
+                alt="Material Box sample image"
+                src="images/sample-1.jpg"
+              />
 
-              <p>Creating the above image with the effect is as simple as adding a <code class="language-html">materialboxed</code> class to the image tag.</p>
+              <p>
+                Creating the above image with the effect is as simple as adding
+                a <code class="language-html">materialboxed</code> class to the
+                image tag.
+              </p>
               <pre><code class="language-html">
 <xmp><img class="materialboxed" width="650" alt="Material Box sample image" src="images/sample-1.jpg"></xmp>
       </code></pre>
@@ -63,32 +78,43 @@
                     <td>onOpenStart</td>
                     <td>Function</td>
                     <td>null</td>
-                    <td>Callback function called before materialbox is opened.</td>
+                    <td>
+                      Callback function called before materialbox is opened.
+                    </td>
                   </tr>
                   <tr>
                     <td>onOpenEnd</td>
                     <td>Function</td>
                     <td>null</td>
-                    <td>Callback function called after materialbox is opened.</td>
+                    <td>
+                      Callback function called after materialbox is opened.
+                    </td>
                   </tr>
                   <tr>
                     <td>onCloseStart</td>
                     <td>Function</td>
                     <td>null</td>
-                    <td>Callback function called before materialbox is closed.</td>
+                    <td>
+                      Callback function called before materialbox is closed.
+                    </td>
                   </tr>
                   <tr>
                     <td>onCloseEnd</td>
                     <td>Function</td>
                     <td>null</td>
-                    <td>Callback function called after materialbox is closed.</td>
+                    <td>
+                      Callback function called after materialbox is closed.
+                    </td>
                   </tr>
                 </tbody>
               </table>
 
               <h4>Methods</h4>
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre><code class="language-javascript col s12">
                   const instance = M.Materialbox.getInstance(elem);
           </code></pre>
@@ -162,10 +188,16 @@
 
               <h4>Captions</h4>
               <p>
-                It is very easy to add a short caption to your photo. Just add the caption as a
+                It is very easy to add a short caption to your photo. Just add
+                the caption as a
                 <code class="language-html">data-caption</code> attribute.
               </p>
-              <img class="materialboxed" data-caption="A picture of a way with a group of trees in a park" width="250" src="images/placeholder/800x400_d.jpg" />
+              <img
+                class="materialboxed"
+                data-caption="A picture of a way with a group of trees in a park"
+                width="250"
+                src="images/placeholder/800x400_d.jpg"
+              />
               <pre><code class="language-html">
 <xmp><img class="materialboxed" data-caption="A picture of a way with a group of trees in a park" width="250" alt="Sample image for Material Box with caption" src="images/placeholder/800x400_d.jpg"></xmp>
           </code></pre>
@@ -175,14 +207,19 @@
             <div id="slider" class="scrollspy section">
               <h3 class="header">Slider</h3>
               <p class="caption">
-                Our slider is a simple and elegant image carousel. You can also have captions that will be transitioned on their own depending on their alignment. You can also have
-                indicators that show up on the bottom of the slider.
+                Our slider is a simple and elegant image carousel. You can also
+                have captions that will be transitioned on their own depending
+                on their alignment. You can also have indicators that show up on
+                the bottom of the slider.
               </p>
 
               <div class="slider">
                 <ul class="slides">
                   <li>
-                    <img src="images/placeholder/800x400_a.jpg" alt="Sample image for first slide" />
+                    <img
+                      src="images/placeholder/800x400_a.jpg"
+                      alt="Sample image for first slide"
+                    />
                     <!-- random image -->
                     <div class="caption center-align">
                       <h3>This is our big Tagline!</h3>
@@ -190,7 +227,10 @@
                     </div>
                   </li>
                   <li>
-                    <img src="images/placeholder/800x400_b.jpg" alt="Sample image for second slide" />
+                    <img
+                      src="images/placeholder/800x400_b.jpg"
+                      alt="Sample image for second slide"
+                    />
                     <!-- random image -->
                     <div class="caption left-align">
                       <h3>Left Aligned Caption</h3>
@@ -198,7 +238,10 @@
                     </div>
                   </li>
                   <li>
-                    <img src="images/placeholder/800x400_c.jpg" alt="Sample image for third slide" />
+                    <img
+                      src="images/placeholder/800x400_c.jpg"
+                      alt="Sample image for third slide"
+                    />
                     <!-- random image -->
                     <div class="caption right-align">
                       <h3>Right Aligned Caption</h3>
@@ -206,7 +249,10 @@
                     </div>
                   </li>
                   <li>
-                    <img src="images/placeholder/800x400_d.jpg" alt="Sample image for fourth slide" />
+                    <img
+                      src="images/placeholder/800x400_d.jpg"
+                      alt="Sample image for fourth slide"
+                    />
                     <!-- random image -->
                     <div class="caption center-align">
                       <h3>This is our big Tagline!</h3>
@@ -311,32 +357,52 @@
                     <td>pauseOnFocus</td>
                     <td>Boolean</td>
                     <td>true</td>
-                    <td>If slider should pause when keyboard focus is received.</td>
+                    <td>
+                      If slider should pause when keyboard focus is received.
+                    </td>
                   </tr>
                   <tr>
                     <td>pauseOnHover</td>
                     <td>Boolean</td>
                     <td>true</td>
-                    <td>If slider should pause when is hovered by a pointer.</td>
+                    <td>
+                      If slider should pause when is hovered by a pointer.
+                    </td>
                   </tr>
                   <tr>
                     <td>indicatorLabelFunc</td>
                     <td>Function</td>
                     <td>null</td>
                     <td>
-                      <p>Optional function used to generate ARIA label to indicators (for accessibility purposes).</p>
-                      <p>It receives the current index, starting from "1", and a boolean indicating whether it is the current element or not.</p>
-                      <p>If not specified, the generated label is going to be the current index.</p>
+                      <p>
+                        Optional function used to generate ARIA label to
+                        indicators (for accessibility purposes).
+                      </p>
+                      <p>
+                        It receives the current index, starting from "1", and a
+                        boolean indicating whether it is the current element or
+                        not.
+                      </p>
+                      <p>
+                        If not specified, the generated label is going to be the
+                        current index.
+                      </p>
                     </td>
                   </tr>
                 </tbody>
               </table>
 
               <h4>Methods</h4>
-              <p>We have methods to pause, start, move to next and move to previous slide.</p>
+              <p>
+                We have methods to pause, start, move to next and move to
+                previous slide.
+              </p>
 
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre><code class="language-javascript col s12">
                   const instance = M.Slider.getInstance(elem);
           </code></pre>
@@ -401,14 +467,26 @@
                   <tr>
                     <td>eventPause</td>
                     <td>Boolean</td>
-                    <td>Indicates whether the slider is paused by a focus/mouse event or not.</td>
+                    <td>
+                      Indicates whether the slider is paused by a focus/mouse
+                      event or not.
+                    </td>
                   </tr>
                 </tbody>
               </table>
 
               <h4>Fullscreen Slider</h4>
-              <p>You can easliy make this slider a fullscreen slider by adding the class <code class="language-html">fullscreen</code> to the slider div. Here's a quick demo.</p>
-              <a href="fullscreen-slider-demo.html" target="_blank" class="btn-large waves-effect waves-light">Open Demo</a>
+              <p>
+                You can easliy make this slider a fullscreen slider by adding
+                the class <code class="language-html">fullscreen</code> to the
+                slider div. Here's a quick demo.
+              </p>
+              <a
+                href="fullscreen-slider-demo.html"
+                target="_blank"
+                class="btn-large waves-effect waves-light"
+                >Open Demo</a
+              >
             </div>
           </div>
 
@@ -431,6 +509,6 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

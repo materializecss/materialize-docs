@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     {{> head }}
@@ -14,8 +14,10 @@
             <div id="checkbox" class="section scrollspy">
               <p>
                 Use checkboxes when looking for yes or no answers. The
-                <code class="language-html">for</code> attribute is necessary to bind our custom checkbox with the input. Add the input's <code class="language-html">id</code> as
-                the value of the <code class="language-html">for</code> attribute of the label.
+                <code class="language-html">for</code> attribute is necessary to
+                bind our custom checkbox with the input. Add the input's
+                <code class="language-html">id</code> as the value of the
+                <code class="language-html">for</code> attribute of the label.
               </p>
               <form action="#">
                 <p>
@@ -32,7 +34,11 @@
                 </p>
                 <p>
                   <label>
-                    <input type="checkbox" class="filled-in" checked="checked" />
+                    <input
+                      type="checkbox"
+                      class="filled-in"
+                      checked="checked"
+                    />
                     <span>Filled in</span>
                   </label>
                 </p>
@@ -44,7 +50,11 @@
                 </p>
                 <p>
                   <label>
-                    <input type="checkbox" checked="checked" disabled="disabled" />
+                    <input
+                      type="checkbox"
+                      checked="checked"
+                      disabled="disabled"
+                    />
                     <span>Green</span>
                   </label>
                 </p>
@@ -116,6 +126,6 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

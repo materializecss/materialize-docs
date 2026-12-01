@@ -1,30 +1,36 @@
-import { applyTheme, argbFromHex, themeFromSourceColor } from "@material/material-color-utilities";
+import {
+  applyTheme,
+  argbFromHex,
+  themeFromSourceColor,
+} from "@material/material-color-utilities";
 import { CssGenerator } from "./css-generator";
 
 export class Themes {
-  static themePrimaryColorStorageKey: string = "theme-primary-color";
-  static themeModeStorageKey: string = "theme-mode";
+  static themePrimaryColorStorageKey = "theme-primary-color";
+  static themeModeStorageKey = "theme-mode";
 
-  constructor(private document: Document) {}
+  constructor(document) {}
 
-  setThemePrimaryColor(value: string) {
+  setThemePrimaryColor(value) {
     localStorage.setItem(Themes.themePrimaryColorStorageKey, value);
     this.applyThemeProperties(this.isDarkMode());
   }
 
-  getThemePrimaryColor(): string {
+  getThemePrimaryColor() {
     let themeColor = localStorage.getItem(Themes.themePrimaryColorStorageKey);
     if (!themeColor) themeColor = "#006495";
     return themeColor;
   }
 
-  isDarkMode(): boolean {
+  isDarkMode() {
     // Manually stored
     const stored = localStorage.getItem(Themes.themeModeStorageKey);
     if (stored === "dark") return true;
     if (stored === "light") return false;
     // Via CSS or System
-    const isDarkModeByCss = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const isDarkModeByCss =
+      window.matchMedia &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches;
     return isDarkModeByCss;
   }
 
@@ -40,13 +46,17 @@ export class Themes {
     this.applyThemeProperties(true);
   }
 
-  public applyThemeProperties(isDark: boolean) {
+  applyThemeProperties(isDark) {
     let themeColor = this.getThemePrimaryColor();
     const color = argbFromHex(themeColor);
     const atheme = themeFromSourceColor(color);
-    const target = this.document.body;
-    this.document.documentElement.style.colorScheme = isDark ? "dark" : "light";
-    applyTheme(atheme, { target: target, dark: isDark, brightnessSuffix: true });
+    const target = document.body;
+    document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+    applyTheme(atheme, {
+      target: target,
+      dark: isDark,
+      brightnessSuffix: true,
+    });
   }
 
   downloadCss() {
@@ -58,7 +68,10 @@ export class Themes {
 
   downloadFile(filename, text) {
     const element = document.createElement("a");
-    element.setAttribute("href", "data:text/plain;charset=utf-8," + encodeURIComponent(text));
+    element.setAttribute(
+      "href",
+      "data:text/plain;charset=utf-8," + encodeURIComponent(text),
+    );
     element.setAttribute("download", filename);
     element.style.display = "none";
     document.body.appendChild(element);
@@ -66,7 +79,7 @@ export class Themes {
     document.body.removeChild(element);
   }
 
-  setThemeProperty(target: HTMLElement, targetProp: string, sourceProp: string) {
+  setThemeProperty(target, targetProp, sourceProp) {
     const color = target.style.getPropertyValue(sourceProp);
     target.style.setProperty(targetProp, color);
   }

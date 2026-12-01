@@ -1,6 +1,6 @@
-## Requirements
+# MaterializeWeb Docs
 
-This project uses pnpm with workspaces. So pnpm [should be installed](https://pnpm.io/installation).
+This repository hosts docs of materialize components which can be found in the main repo.
 
 ## Project generation
 
@@ -17,10 +17,7 @@ head, navbar and footer in all html pages has been defined using [vite-plugin-ha
 ```
 git clone https://github.com/materializecss/materialize-docs.git
 cd materialize-docs
-git submodule init
-git submodule update
-pnpm install
-pnpm dev
+npm i
 ```
 
 This is a very convenient way to work in materialize or docs because all changes in both projects are inmediately displayed in the browser.
@@ -46,7 +43,7 @@ The versions are managed in docs/version/ to keep different versions. The workfl
 
 This has to be done after release process of the core repo and releasing on npm
 
-- Pull newest package in [packages/materialize]() (later pull version by tag)
+- Pull newest package in [packages/materialize](<>) (later pull version by tag)
 - Update version string in **src/public/info**, **src/getting-started.html**, **partials/navbar.html**
 - Run docs locally and check manually with `pnpm dev` & `pnpm build`
 - run `node release.js` to create new version

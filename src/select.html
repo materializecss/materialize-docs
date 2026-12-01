@@ -12,8 +12,10 @@
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
             <div id="introduction" class="section scrollspy">
               <p>
-                Select allows user input through specified options. Make sure you wrap it in a
-                <code class="language-html">.input-field</code> for proper alignment with other text fields.
+                Select allows user input through specified options. Make sure
+                you wrap it in a
+                <code class="language-html">.input-field</code> for proper
+                alignment with other text fields.
               </p>
 
               <div class="row">
@@ -21,7 +23,9 @@
                   <div class="row">
                     <div class="input-field outlined col s12 m6">
                       <select id="select-example-1">
-                        <option value="" disabled selected>Choose your option</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
                         <option value="1">Option 1</option>
                         <option value="2">Option 2</option>
                         <option value="3">Option 3</option>
@@ -32,18 +36,23 @@
                     <div class="col s12">
                       <p>
                         You can add the property
-                        <code class="language-html">multiple</code> to get the multiple select and select several options.
+                        <code class="language-html">multiple</code> to get the
+                        multiple select and select several options.
                       </p>
                     </div>
 
                     <div class="input-field col s12 m6">
                       <select id="select-example-2" multiple>
-                        <option value="" disabled selected>Choose your option</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
                         <option value="1">Option 1</option>
                         <option value="2">Option 2</option>
                         <option value="3">Option 3</option>
                       </select>
-                      <label for="select-example-2">Materialize Multiple Select</label>
+                      <label for="select-example-2"
+                        >Materialize Multiple Select</label
+                      >
                     </div>
 
                     <div class="col s12">
@@ -64,39 +73,71 @@
                     </div>
                     <div class="col s12">
                       <p>
-                        You can add icons to your options in any type of select. In the option you add the image source with the
+                        You can add icons to your options in any type of select.
+                        In the option you add the image source with the
                         <code class="language-html">data-icon</code>
                         attribute.
                       </p>
                     </div>
                     <div class="input-field col s12 m6">
                       <select id="select-example-4" class="icons">
-                        <option value="" disabled selected>Choose your option</option>
-                        <option value="" data-icon="images/sample-1.jpg">example 1</option>
-                        <option value="" data-icon="images/office.jpg">example 2</option>
-                        <option value="" data-icon="images/yuna.jpg">example 3</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
+                        <option value="" data-icon="images/sample-1.jpg">
+                          example 1
+                        </option>
+                        <option value="" data-icon="images/office.jpg">
+                          example 2
+                        </option>
+                        <option value="" data-icon="images/yuna.jpg">
+                          example 3
+                        </option>
                       </select>
                       <label for="select-example-4">Images in select</label>
                     </div>
                     <div class="input-field col s12 m6">
                       <select id="select-example-5" class="icons">
-                        <option value="" disabled selected>Choose your option</option>
-                        <option value="" data-icon="images/sample-1.jpg" class="left">example 1</option>
-                        <option value="" data-icon="images/office.jpg" class="left">example 2</option>
-                        <option value="" data-icon="images/yuna.jpg" class="left">example 3</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
+                        <option
+                          value=""
+                          data-icon="images/sample-1.jpg"
+                          class="left"
+                        >
+                          example 1
+                        </option>
+                        <option
+                          value=""
+                          data-icon="images/office.jpg"
+                          class="left"
+                        >
+                          example 2
+                        </option>
+                        <option
+                          value=""
+                          data-icon="images/yuna.jpg"
+                          class="left"
+                        >
+                          example 3
+                        </option>
                       </select>
                       <label for="select-example-5">Images in select</label>
                     </div>
                     <div class="col s12">
                       <p>
                         You can add the class
-                        <code class="language-html">browser-default</code> to get the browser default.
+                        <code class="language-html">browser-default</code> to
+                        get the browser default.
                       </p>
                     </div>
                     <div class="col s12 m6">
                       <label for="select-example-6">Browser Select</label>
                       <select id="select-example-6" class="browser-default">
-                        <option value="" disabled selected>Choose your option</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
                         <option value="1">Option 1</option>
                         <option value="2">Option 2</option>
                         <option value="3">Option 3</option>
@@ -176,8 +217,10 @@
             <div id="initialization" class="scrollspy section">
               <h3 class="header">Initialization</h3>
               <p>
-                You must initialize the select element as shown below. In addition, you will need a separate call to init() for any dynamically generated select or any changes to
-                an existing select.
+                You must initialize the select element as shown below. In
+                addition, you will need a separate call to init() for any
+                dynamically generated select or any changes to an existing
+                select.
               </p>
 
               <pre><code class="language-javascript">
@@ -213,7 +256,9 @@
                     <td>dropdownOptions</td>
                     <td>Object</td>
                     <td>{}</td>
-                    <td>Pass options object to select dropdown initialization.</td>
+                    <td>
+                      Pass options object to select dropdown initialization.
+                    </td>
                   </tr>
                   <tr>
                     <td>selected</td>
@@ -228,7 +273,10 @@
             <div id="methods" class="scrollspy section">
               <h3 class="header">Methods</h3>
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre><code class="language-javascript col s12">
                   const instance = M.FormSelect.getInstance(elem);
         </code></pre>
@@ -289,7 +337,10 @@ instance.destroy();
                   <tr>
                     <td>labelEl</td>
                     <td>Element</td>
-                    <td>Label associated with the current select element. Is "null", if not detected.</td>
+                    <td>
+                      Label associated with the current select element. Is
+                      "null", if not detected.
+                    </td>
                   </tr>
                   <tr>
                     <td>input</td>
@@ -311,15 +362,19 @@ instance.destroy();
                   <h3 class="header">Disabled Styles</h3>
                   <p>
                     You can also add
-                    <code class="language-html">disabled</code> to the select element to make the whole thing disabled. Or if you add <code class="language-html">disabled</code> to
-                    the options, the individual options will be unselectable.
+                    <code class="language-html">disabled</code> to the select
+                    element to make the whole thing disabled. Or if you add
+                    <code class="language-html">disabled</code> to the options,
+                    the individual options will be unselectable.
                   </p>
                 </div>
                 <form class="col s12 m6">
                   <div class="row">
                     <div class="col s12 input-field">
                       <select id="select-example-7" disabled>
-                        <option value="" disabled selected>Choose your option</option>
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
                         <option value="1">Option 1</option>
                         <option value="2">Option 2</option>
                         <option value="3">Option 3</option>
@@ -330,8 +385,14 @@ instance.destroy();
                   <div class="row">
                     <div class="col s12">
                       <label for="select-example-8">Browser Disabled</label>
-                      <select id="select-example-8" class="browser-default" disabled>
-                        <option value="" disabled selected>Choose your option</option>
+                      <select
+                        id="select-example-8"
+                        class="browser-default"
+                        disabled
+                      >
+                        <option value="" disabled selected>
+                          Choose your option
+                        </option>
                         <option value="1">Option 1</option>
                         <option value="2">Option 2</option>
                         <option value="3">Option 3</option>
@@ -395,6 +456,6 @@ instance.destroy();
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

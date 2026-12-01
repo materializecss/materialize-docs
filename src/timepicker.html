@@ -46,13 +46,20 @@
                       <td>duration</td>
                       <td>Number</td>
                       <td>350</td>
-                      <td>Duration of the transition from/to the hours/minutes view.</td>
+                      <td>
+                        Duration of the transition from/to the hours/minutes
+                        view.
+                      </td>
                     </tr>
                     <tr>
                       <td>container</td>
                       <td>Element || String</td>
                       <td>null</td>
-                      <td>Specify a DOM element OR selector for a DOM element to render the time picker in, by default it will be placed before the input.</td>
+                      <td>
+                        Specify a DOM element OR selector for a DOM element to
+                        render the time picker in, by default it will be placed
+                        before the input.
+                      </td>
                     </tr>
                     <tr>
                       <td>showClearBtn</td>
@@ -64,7 +71,9 @@
                       <td>defaultTime</td>
                       <td>String</td>
                       <td>'now'</td>
-                      <td>Default time to set on the timepicker 'now' or '13:14'</td>
+                      <td>
+                        Default time to set on the timepicker 'now' or '13:14'
+                      </td>
                     </tr>
                     <tr>
                       <td>fromNow</td>
@@ -82,7 +91,10 @@
                       <td>autoClose</td>
                       <td>Boolean</td>
                       <td>false</td>
-                      <td><span class="red-text">DEPRECATED</span> Automatically close picker when minute is selected.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Automatically
+                        close picker when minute is selected.
+                      </td>
                     </tr>
                     <tr>
                       <td>twelveHour</td>
@@ -100,31 +112,46 @@
                       <td>onOpenStart</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function called before modal is opened.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function called before modal is opened.
+                      </td>
                     </tr>
                     <tr>
                       <td>onOpenEnd</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function called after modal is opened.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function called after modal is opened.
+                      </td>
                     </tr>
                     <tr>
                       <td>onCloseStart</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function called before modal is closed.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function called before modal is closed.
+                      </td>
                     </tr>
                     <tr>
                       <td>onCloseEnd</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td><span class="red-text">DEPRECATED</span> Callback function called after modal is closed.</td>
+                      <td>
+                        <span class="red-text">DEPRECATED</span> Callback
+                        function called after modal is closed.
+                      </td>
                     </tr>
                     <tr>
                       <td>onSelect</td>
                       <td>Function</td>
                       <td>null</td>
-                      <td>Callback function when a time is selected, first parameter is the hour and the second is the minute.</td>
+                      <td>
+                        Callback function when a time is selected, first
+                        parameter is the hour and the second is the minute.
+                      </td>
                     </tr>
                     <tr>
                       <td>onInputInteraction</td>
@@ -136,7 +163,10 @@
                       <td>autoSubmit</td>
                       <td>Boolean</td>
                       <td>true</td>
-                      <td>Condition to auto submit selected date to input field, 'true' condition will remove the confirmation buttons.</td>
+                      <td>
+                        Condition to auto submit selected date to input field,
+                        'true' condition will remove the confirmation buttons.
+                      </td>
                     </tr>
                     <tr>
                       <td>onDone</td>
@@ -197,7 +227,9 @@
                     <tr>
                       <td>el</td>
                       <td>Element</td>
-                      <td>The input element the plugin was initialized with.</td>
+                      <td>
+                        The input element the plugin was initialized with.
+                      </td>
                     </tr>
                     <tr>
                       <td>options</td>
@@ -222,14 +254,20 @@
                 <h5>Methods</h5>
 
                 <blockquote>
-                  <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                  <p>
+                    All the methods are called on the plugin instance. You can
+                    get the plugin instance like this:
+                  </p>
                   <pre><code class="language-javascript col s12">const instance = M.Timepicker.getInstance(elem);</code></pre>
                 </blockquote>
 
                 <h5 class="method-header">.showView();</h5>
                 <p>Show hours or minutes view on timepicker</p>
                 <h6>Arguments</h6>
-                <p><b>String:</b> The name of the view you want to switch to, 'hours' or 'minutes'.</p>
+                <p>
+                  <b>String:</b> The name of the view you want to switch to,
+                  'hours' or 'minutes'.
+                </p>
                 <pre><code class="language-javascript col s12">instance.showView('hours');</code></pre>
 
                 <h5 class="method-header">.destroy();</h5>
@@ -259,6 +297,6 @@
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

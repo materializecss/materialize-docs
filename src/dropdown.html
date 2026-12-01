@@ -13,14 +13,20 @@
             <div id="introduction" class="scrollspy section">
               <p class="caption">
                 Add a dropdown list to any button. Make sure that the
-                <code class="language-html">data-target</code> attribute matches the id in the <code class="language-html">ul</code> tag. You can add a divider with an empty li
-                element and a
+                <code class="language-html">data-target</code> attribute matches
+                the id in the <code class="language-html">ul</code> tag. You can
+                add a divider with an empty li element and a
                 <code class="language-html">divider</code>
                 class. You can also add icons. Just add the icon inside the
                 <code class="language-html">anchor</code> tag.
               </p>
 
-              <a class="dropdown-trigger btn tonal" href="#" data-target="dropdown1">Drop Me!</a>
+              <a
+                class="dropdown-trigger btn tonal"
+                href="#"
+                data-target="dropdown1"
+                >Drop Me!</a
+              >
 
               <ul id="dropdown1" class="dropdown-content">
                 <li>
@@ -34,7 +40,9 @@
                   <a href="#!">three</a>
                 </li>
                 <li>
-                  <a href="#!"> <i class="material-icons">view_module</i>four</a>
+                  <a href="#!">
+                    <i class="material-icons">view_module</i>four</a
+                  >
                 </li>
                 <li>
                   <a href="#!"> <i class="material-icons">cloud</i>five</a>
@@ -96,19 +104,27 @@ document.addEventListener('DOMContentLoaded', function() {
                     <td>autoTrigger</td>
                     <td>Boolean</td>
                     <td>true</td>
-                    <td>If true, automatically focus dropdown el for keyboard.</td>
+                    <td>
+                      If true, automatically focus dropdown el for keyboard.
+                    </td>
                   </tr>
                   <tr>
                     <td>constrainWidth</td>
                     <td>Boolean</td>
                     <td>true</td>
-                    <td>If true, constrainWidth to the size of the dropdown activator.</td>
+                    <td>
+                      If true, constrainWidth to the size of the dropdown
+                      activator.
+                    </td>
                   </tr>
                   <tr>
                     <td>container</td>
                     <td>Element</td>
                     <td>null</td>
-                    <td>Provide an element that will be the bounding container of the dropdown.</td>
+                    <td>
+                      Provide an element that will be the bounding container of
+                      the dropdown.
+                    </td>
                   </tr>
                   <tr>
                     <td>coverTrigger</td>
@@ -132,7 +148,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     <td>inDuration</td>
                     <td>Number</td>
                     <td>150</td>
-                    <td>The duration of the transition enter in milliseconds.</td>
+                    <td>
+                      The duration of the transition enter in milliseconds.
+                    </td>
                   </tr>
                   <tr>
                     <td>outDuration</td>
@@ -172,7 +190,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="row">
                   <div class="col s12 m6">
                     <!-- Dropdown Trigger 1 -->
-                    <a id="dropdown-demo-left" class="dropdown-trigger btn" href="#" data-target="dropdown2" style="width: 100%">Left DropDown!</a>
+                    <a
+                      id="dropdown-demo-left"
+                      class="dropdown-trigger btn"
+                      href="#"
+                      data-target="dropdown2"
+                      style="width: 100%"
+                      >Left DropDown!</a
+                    >
                     <!-- Dropdown Structure 1 -->
                     <ul id="dropdown2" class="dropdown-content">
                       <li><a href="#!">one</a></li>
@@ -180,7 +205,9 @@ document.addEventListener('DOMContentLoaded', function() {
                       <li class="divider" tabindex="-1"></li>
                       <li><a href="#!">three</a></li>
                       <li>
-                        <a href="#!"><i class="material-icons">view_module</i>four</a>
+                        <a href="#!"
+                          ><i class="material-icons">view_module</i>four</a
+                        >
                       </li>
                       <li>
                         <a href="#!"><i class="material-icons">cloud</i>five</a>
@@ -189,7 +216,14 @@ document.addEventListener('DOMContentLoaded', function() {
                   </div>
                   <div class="col s12 m6">
                     <!-- Dropdown Trigger 2 -->
-                    <a id="dropdown-demo-right" class="dropdown-trigger btn" href="#" data-target="dropdown3" style="width: 100%">Right DropDown!</a>
+                    <a
+                      id="dropdown-demo-right"
+                      class="dropdown-trigger btn"
+                      href="#"
+                      data-target="dropdown3"
+                      style="width: 100%"
+                      >Right DropDown!</a
+                    >
                     <!-- Dropdown Structure 2 -->
                     <ul id="dropdown3" class="dropdown-content">
                       <li><a href="#!">one</a></li>
@@ -197,7 +231,9 @@ document.addEventListener('DOMContentLoaded', function() {
                       <li class="divider" tabindex="-1"></li>
                       <li><a href="#!">three</a></li>
                       <li>
-                        <a href="#!"><i class="material-icons">view_module</i>four</a>
+                        <a href="#!"
+                          ><i class="material-icons">view_module</i>four</a
+                        >
                       </li>
                       <li>
                         <a href="#!"><i class="material-icons">cloud</i>five</a>
@@ -208,7 +244,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
                 <script>
                   document.addEventListener("DOMContentLoaded", function () {
-                    const elems = document.querySelectorAll(".dropdown-trigger")[0];
+                    const elems =
+                      document.querySelectorAll(".dropdown-trigger")[0];
                     const instances = M.Dropdown.init(elems, {
                       // the dropdown is aligned to left
                       alignment: "left",
@@ -217,7 +254,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                   });
                   document.addEventListener("DOMContentLoaded", function () {
-                    const elems = document.querySelectorAll(".dropdown-trigger")[1];
+                    const elems =
+                      document.querySelectorAll(".dropdown-trigger")[1];
                     const instances = M.Dropdown.init(elems, {
                       // the dropdown is aligned to left
                       alignment: "right",
@@ -244,7 +282,10 @@ document.addEventListener('DOMContentLoaded', function() {
             <div id="methods" class="scrollspy section">
               <h3 class="header">Methods</h3>
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre style="padding-top: 0px">
               <span class="copyMessage">Copied!</span>
               <i class="material-icons copyButton">content_copy</i>
@@ -260,7 +301,10 @@ document.addEventListener('DOMContentLoaded', function() {
               <pre><code class="language-javascript col s12">instance.close();</code></pre>
 
               <h5 class="method-header">.recalculateDimensions();</h5>
-              <p>While dropdown is open, you can recalculate its dimensions if its contents have changed.</p>
+              <p>
+                While dropdown is open, you can recalculate its dimensions if
+                its contents have changed.
+              </p>
               <pre><code class="language-javascript col s12">instance.recalculateDimensions();</code></pre>
 
               <h5 class="method-header">.destroy();</h5>
@@ -348,6 +392,6 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

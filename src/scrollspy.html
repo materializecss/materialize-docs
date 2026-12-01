@@ -12,8 +12,11 @@
           <div class="col s12 m8 offset-m1 xl7 offset-xl1">
             <div id="introduction" class="section scrollspy">
               <p class="caption">
-                Scrollspy tracks certain elements and which element the user's screen is currently centered on. Our main demo of this is our table of contents on every
-                documentation page to the right. Clicking on these links will also scroll the page to that element.
+                Scrollspy tracks certain elements and which element the user's
+                screen is currently centered on. Our main demo of this is our
+                table of contents on every documentation page to the right.
+                Clicking on these links will also scroll the page to that
+                element.
               </p>
 
               <pre><code class="language-html">
@@ -95,8 +98,9 @@
               </table>
 
               <h5>getActiveElement</h5>
-              This is the default function used for finding the active element where id is the id of the scrollspy element. It returns a CSS selector of the element you want marked
-              active.
+              This is the default function used for finding the active element
+              where id is the id of the scrollspy element. It returns a CSS
+              selector of the element you want marked active.
               <pre><code class="language-javascript">
   function(id) {
     return 'a[href="#' + id + '"]';
@@ -107,7 +111,10 @@
             <div id="methods" class="scrollspy section">
               <h3 class="header">Methods</h3>
               <blockquote>
-                <p>All the methods are called on the plugin instance. You can get the plugin instance like this:</p>
+                <p>
+                  All the methods are called on the plugin instance. You can get
+                  the plugin instance like this:
+                </p>
                 <pre><code class="language-javascript col s12">
                   const instance = M.ScrollSpy.getInstance(elem);
           </code></pre>
@@ -175,6 +182,6 @@ instance.destroy();
       </div>
     </main>
     {{> footer }}
-    <script type="module" src="/main.ts"></script>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>
