@@ -199,9 +199,8 @@ export const config = {
       id: "versions",
       name: "Versions",
       items: [
-        { id: "version", name: "2.2.2", url: "/version/v2.2.2/" },
-        { id: "version", name: "2.2.1", url: "/version/v2.2.1/" },
-        { id: "version", name: "2.1.1", url: "/version/v2.1.1/" },
+        { id: "version", name: "2.3.X", url: "/version/v2.3.X/" },
+        { id: "version", name: "2.2.X", url: "/version/v2.2.X/" },
       ],
     },
   ],
